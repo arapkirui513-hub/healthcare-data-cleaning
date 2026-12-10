@@ -41,6 +41,14 @@ PLACEHOLDER_EMAILS = {
 
 PLACEHOLDER_PHONES = {"555-555-5555", "123-456-7890", "098-765-4321"}
 
+# pandas reads the string "None" as a missing value by default, which hides
+# the 206 "None" strings in Condition from the report and from clean().
+# This is pandas' default NA list without "None".
+NA_VALUES = [
+    "", "#N/A", "#N/A N/A", "#NA", "-1.#IND", "-1.#QNAN", "-NaN", "-nan",
+    "1.#IND", "1.#QNAN", "<NA>", "N/A", "NA", "NULL", "NaN", "n/a", "nan", "null",
+]
+
 TEXT_AGE_MAP = {
     "forty":  40,
     "thirty": 30,
@@ -74,7 +82,7 @@ def snapshot(df: pd.DataFrame) -> dict:
         "non_iso_dates":      int((~df["Visit Date"].dropna().astype(str).str.match(r"^\d{4}-\d{2}-\d{2}$")).sum()),
         "names_with_spaces":  int(df["Patient Name"].str.strip().ne(df["Patient Name"]).sum()),
         "none_condition":     int((df["Condition"] == "None").sum()),
-        "missing_condition":  int(df["Condition"].isna().sum()),
+        "missing_condition":  int((df["Condition"].isna() | (df["Condition"] == "None")).sum()),
         "missing_bp":         int(df["Blood Pressure"].isna().sum()),
         "missing_chol":       int(df["Cholesterol"].isna().sum()),
         "placeholder_emails": int(df["Email"].isin(PLACEHOLDER_EMAILS).sum()),
@@ -190,7 +198,7 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
 
     print(f"Loading  → {INPUT_FILE}")
-    df_raw = pd.read_csv(INPUT_FILE)
+    df_raw = pd.read_csv(INPUT_FILE, keep_default_na=False, na_values=NA_VALUES)
 
     before = snapshot(df_raw)
 

@@ -38,6 +38,8 @@ A complete end-to-end data quality pipeline for a messy healthcare dataset — f
 
 **No rows were removed.** All 1,000 records are preserved in the output.
 
+**`Phone Number` is intentionally all null in the cleaned CSV.** Every source value was either a placeholder (621) or blank (379), so none was a usable phone number.
+
 ---
 
 ## Files
@@ -57,7 +59,7 @@ A complete end-to-end data quality pipeline for a messy healthcare dataset — f
 
 **Requirements**
 ```bash
-pip install pandas python-dateutil
+pip install -r requirements.txt
 ```
 
 **Run the cleaning pipeline**
