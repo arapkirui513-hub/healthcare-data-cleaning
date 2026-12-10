@@ -13,7 +13,7 @@
   Text values in Age                  176         0  ✓ FIXED
   Non-ISO visit dates                1000         0  ✓ FIXED
   Names with whitespace              1000         0  ✓ FIXED
-  'None' in Condition                   0         0  ⚑ FLAGGED
+  'None' in Condition                 206         0  ✓ FIXED
   Missing Condition                   206       206  ⚑ FLAGGED
   Missing Blood Pressure              166       166  ⚑ FLAGGED
   Missing Cholesterol                 231       231  ⚑ FLAGGED

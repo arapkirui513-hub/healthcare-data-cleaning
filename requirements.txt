@@ -1,0 +1,4 @@
+# Tested on 10 Dec 2026: pandas 2.2.2 (Python 3.12) and pandas 3.1.1 (Python 3.14)
+# produce byte-identical healthcare_clean.csv and quality_report.txt.
+pandas>=2.2,<4
+python-dateutil>=2.9
