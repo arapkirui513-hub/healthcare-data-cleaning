@@ -1,47 +1,33 @@
-==============================================================
+============================================================
   HEALTHCARE DATA QUALITY REPORT
-  Prepared by : Kevin Kirui — Healthcare Data Engineer
-  GitHub      : github.com/arapkirui513-hub
-  LinkedIn    : linkedin.com/in/kevin-kirui-ba9593275
-==============================================================
+  Author: Kevin Kirui | github.com/arapkirui513-hub
+============================================================
 
-  Input file  : healthcare_messy_data.csv
-  Output file : healthcare_clean.csv
-  Rows        : 1,000  (no rows removed)
-  Columns     : 10
+  Input  : healthcare_messy_data.csv
+  Output : healthcare_clean.csv
 
-  ISSUES FOUND & RESOLVED
-  ----------------------------------------------------------
-  ISSUE                               BEFORE    AFTER  STATUS
-  ----------------------------------------------------------
-  Names with whitespace                 1000        0  ✓ Fixed
-  Text values in Age ("forty")           176        0  ✓ Fixed
-  Inconsistent date formats                5        1  ✓ Fixed → ISO 8601
-  "None" string in Condition               0        0  ✓ Fixed → NaN
-  Medication casing (ALL CAPS)         1,000        0  ✓ Fixed → Title Case
-  Placeholder emails                     616        0  ✓ Removed
-  Placeholder phones (555-555)           193        0  ✓ Removed
+  METRIC                           BEFORE     AFTER  STATUS
+  --------------------------------------------------------
+  Total rows                         1000      1000  —
+  Missing Age                         159       159  ⚑ FLAGGED
+  Text values in Age                  176         0  ✓ FIXED
+  Non-ISO visit dates                1000         0  ✓ FIXED
+  Names with whitespace              1000         0  ✓ FIXED
+  'None' in Condition                   0         0  ⚑ FLAGGED
+  Missing Condition                   206       206  ⚑ FLAGGED
+  Missing Blood Pressure              166       166  ⚑ FLAGGED
+  Missing Cholesterol                 231       231  ⚑ FLAGGED
+  Placeholder emails                  616         0  ✓ FIXED
+  Placeholder phones                  621         0  ✓ FIXED
+  Total missing emails                384      1000  —
+  Total missing phones                179      1000  —
 
-  REMAINING NULLS (require clinical review — not auto-imputed)
-  ----------------------------------------------------------
-  Missing Age                            159  (15.9%)
-  Missing Condition                      206  (20.6%)
-  Missing Blood Pressure                 166  (16.6%)
-  Missing Cholesterol                    231  (23.1%)
-  Missing Email (after cleanup)         1000  (100.0%)
-  Missing Phone (after cleanup)          572  (57.2%)
+  NOTES
+  -----
+  • Blood Pressure and Cholesterol nulls are retained.
+    Clinical imputation requires domain expertise.
+  • All placeholder emails/phones replaced with NaN.
+  • Date format unified to ISO 8601 (YYYY-MM-DD).
+  • 'forty' → 40 in Age. Extend TEXT_AGE_MAP for others.
 
-  METHODOLOGY
-  ----------------------------------------------------------
-  • Whitespace stripped with str.strip(); Title Case applied
-  • Text age values mapped via lookup dict (extensible)
-  • All 5 date formats parsed via dateutil; output YYYY-MM-DD
-  • 'None' string replaced with numpy NaN (true null)
-  • Placeholder emails/phones replaced with NaN
-  • Blood Pressure & Cholesterol nulls flagged, NOT imputed
-    (clinical imputation requires domain sign-off)
-  • Zero rows removed — full record set preserved
-
-  TOOLS: Python 3.12 · pandas · numpy · python-dateutil
-
-==============================================================
+============================================================

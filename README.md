@@ -34,7 +34,7 @@ A complete end-to-end data quality pipeline for a messy healthcare dataset — f
 | `"None"` string instead of null | 206 | Replaced with `NaN` |
 | ALL CAPS medication names | all rows | Title Case |
 | Placeholder emails | 616 | Replaced with `NaN` |
-| Placeholder phones (`555-555-5555`) | 193 | Replaced with `NaN` |
+| Placeholder phones (`555-555-5555`, `123-456-7890`, `098-765-4321`) | 621 | Replaced with `NaN` |
 
 **No rows were removed.** All 1,000 records are preserved in the output.
 

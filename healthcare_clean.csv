@@ -11,38 +11,38 @@ Laura Martinez,60.0,Other,Heart Disease,None,2020-01-15,140/90,180.0,,
 Michael Wilson,40.0,Female,,Albuterol,2020-02-20,140/90,220.0,,
 Emily Davis,25.0,Male,Asthma,Atorvastatin,2018-04-05,120/80,200.0,,
 Laura Martinez,,Male,,Atorvastatin,2020-02-20,130/85,200.0,,
-Laura Martinez,40.0,Male,Diabetes,Albuterol,2019-03-25,140/90,180.0,,123-456-7890
+Laura Martinez,40.0,Male,Diabetes,Albuterol,2019-03-25,140/90,180.0,,
 Robert Brown,25.0,Female,Asthma,Albuterol,2019-03-25,130/85,,,
 Sarah Johnson,70.0,Female,Hypertension,Albuterol,2019-12-01,130/85,220.0,,
-Michael Wilson,35.0,Female,Heart Disease,Atorvastatin,2019-03-25,110/70,180.0,,123-456-7890
+Michael Wilson,35.0,Female,Heart Disease,Atorvastatin,2019-03-25,110/70,180.0,,
 Jane Smith,60.0,Female,Asthma,Albuterol,2020-02-20,120/80,200.0,,
-Laura Martinez,70.0,Female,Asthma,Metformin,2019-03-25,130/85,160.0,,098-765-4321
-Sarah Johnson,25.0,Other,Diabetes,None,2020-01-15,120/80,,,098-765-4321
+Laura Martinez,70.0,Female,Asthma,Metformin,2019-03-25,130/85,160.0,,
+Sarah Johnson,25.0,Other,Diabetes,None,2020-01-15,120/80,,,
 Jane Smith,70.0,Male,Heart Disease,None,2019-03-25,110/70,160.0,,
 Michael Wilson,35.0,Male,Hypertension,Lisinopril,2018-04-05,120/80,180.0,,
-John Doe,25.0,Male,Asthma,Lisinopril,2020-01-15,140/90,200.0,,098-765-4321
+John Doe,25.0,Male,Asthma,Lisinopril,2020-01-15,140/90,200.0,,
 Mary Clark,70.0,Male,Asthma,None,2019-12-01,130/85,220.0,,
 Sarah Johnson,60.0,Male,Diabetes,Metformin,2018-04-05,120/80,160.0,,
-James Taylor,60.0,Male,,Atorvastatin,2020-02-20,,220.0,,123-456-7890
+James Taylor,60.0,Male,,Atorvastatin,2020-02-20,,220.0,,
 John Doe,40.0,Male,Hypertension,Atorvastatin,2020-02-20,120/80,200.0,,
 Mary Clark,70.0,Male,Heart Disease,Metformin,2020-02-20,130/85,160.0,,
-Robert Brown,,Other,Asthma,Atorvastatin,2018-04-05,110/70,220.0,,098-765-4321
+Robert Brown,,Other,Asthma,Atorvastatin,2018-04-05,110/70,220.0,,
 David Lee,70.0,Male,Asthma,Albuterol,2018-04-05,110/70,220.0,,
 Emily Davis,25.0,Other,Hypertension,None,2018-04-05,130/85,160.0,,
-James Taylor,25.0,Female,,None,2020-01-15,140/90,200.0,,098-765-4321
-Robert Brown,70.0,Male,Asthma,Metformin,2020-01-15,140/90,220.0,,098-765-4321
+James Taylor,25.0,Female,,None,2020-01-15,140/90,200.0,,
+Robert Brown,70.0,Male,Asthma,Metformin,2020-01-15,140/90,220.0,,
 Michael Wilson,35.0,Female,Hypertension,Atorvastatin,2020-02-20,110/70,180.0,,
-Robert Brown,60.0,Female,Diabetes,Lisinopril,2019-03-25,110/70,160.0,,098-765-4321
-David Lee,25.0,Female,,Lisinopril,2020-02-20,130/85,,,123-456-7890
-Michael Wilson,60.0,Other,Heart Disease,Atorvastatin,2019-12-01,140/90,,,123-456-7890
+Robert Brown,60.0,Female,Diabetes,Lisinopril,2019-03-25,110/70,160.0,,
+David Lee,25.0,Female,,Lisinopril,2020-02-20,130/85,,,
+Michael Wilson,60.0,Other,Heart Disease,Atorvastatin,2019-12-01,140/90,,,
 James Taylor,25.0,Female,Asthma,Lisinopril,2020-01-15,110/70,200.0,,
 David Lee,40.0,Female,Hypertension,Metformin,2018-04-05,140/90,180.0,,
-Jane Smith,,Female,Diabetes,Metformin,2020-01-15,110/70,220.0,,123-456-7890
-Emily Davis,25.0,Male,Heart Disease,Atorvastatin,2018-04-05,120/80,,,123-456-7890
+Jane Smith,,Female,Diabetes,Metformin,2020-01-15,110/70,220.0,,
+Emily Davis,25.0,Male,Heart Disease,Atorvastatin,2018-04-05,120/80,,,
 James Taylor,60.0,Male,Hypertension,Lisinopril,2019-12-01,,200.0,,
 Jane Smith,40.0,Other,Hypertension,Metformin,2019-12-01,120/80,180.0,,
-Mary Clark,25.0,Other,Heart Disease,Metformin,2020-01-15,110/70,180.0,,098-765-4321
-James Taylor,35.0,Male,Diabetes,Albuterol,2018-04-05,,200.0,,123-456-7890
+Mary Clark,25.0,Other,Heart Disease,Metformin,2020-01-15,110/70,180.0,,
+James Taylor,35.0,Male,Diabetes,Albuterol,2018-04-05,,200.0,,
 Mary Clark,,Other,Diabetes,Albuterol,2019-12-01,,200.0,,
 Michael Wilson,25.0,Male,,Metformin,2020-02-20,110/70,220.0,,
 Jane Smith,40.0,Female,Asthma,Atorvastatin,2020-02-20,110/70,200.0,,
@@ -51,58 +51,58 @@ David Lee,70.0,Other,Heart Disease,None,2020-01-15,110/70,220.0,,
 Laura Martinez,40.0,Male,Heart Disease,Metformin,2019-12-01,130/85,160.0,,
 Robert Brown,40.0,Male,Diabetes,Metformin,2020-01-15,110/70,180.0,,
 John Doe,35.0,Other,Asthma,Metformin,2020-02-20,130/85,180.0,,
-Emily Davis,40.0,Male,,Atorvastatin,2019-12-01,110/70,180.0,,123-456-7890
+Emily Davis,40.0,Male,,Atorvastatin,2019-12-01,110/70,180.0,,
 Jane Smith,35.0,Female,Hypertension,Albuterol,2020-01-15,140/90,160.0,,
-Laura Martinez,25.0,Other,Hypertension,Metformin,2019-03-25,130/85,220.0,,123-456-7890
+Laura Martinez,25.0,Other,Hypertension,Metformin,2019-03-25,130/85,220.0,,
 Emily Davis,35.0,Other,Heart Disease,Metformin,2018-04-05,120/80,220.0,,
-Jane Smith,35.0,Male,Asthma,Lisinopril,2018-04-05,130/85,200.0,,123-456-7890
+Jane Smith,35.0,Male,Asthma,Lisinopril,2018-04-05,130/85,200.0,,
 Sarah Johnson,,Other,Diabetes,Atorvastatin,2019-03-25,140/90,160.0,,
 Sarah Johnson,35.0,Male,Asthma,Metformin,2020-02-20,130/85,200.0,,
-Mary Clark,35.0,Male,Asthma,Lisinopril,2019-12-01,110/70,160.0,,098-765-4321
+Mary Clark,35.0,Male,Asthma,Lisinopril,2019-12-01,110/70,160.0,,
 Emily Davis,70.0,Male,Diabetes,None,2018-04-05,110/70,200.0,,
-Sarah Johnson,25.0,Male,Heart Disease,Metformin,2019-03-25,140/90,,,123-456-7890
+Sarah Johnson,25.0,Male,Heart Disease,Metformin,2019-03-25,140/90,,,
 Jane Smith,,Male,Asthma,Metformin,2019-03-25,,180.0,,
 Mary Clark,70.0,Other,Hypertension,Lisinopril,2020-02-20,110/70,180.0,,
-Jane Smith,60.0,Female,Diabetes,Atorvastatin,2020-02-20,120/80,220.0,,098-765-4321
-Mary Clark,25.0,Female,,Metformin,2020-01-15,140/90,,,123-456-7890
+Jane Smith,60.0,Female,Diabetes,Atorvastatin,2020-02-20,120/80,220.0,,
+Mary Clark,25.0,Female,,Metformin,2020-01-15,140/90,,,
 Emily Davis,25.0,Other,Heart Disease,None,2018-04-05,130/85,180.0,,
 Laura Martinez,60.0,Other,Diabetes,Metformin,2020-01-15,130/85,220.0,,
 David Lee,35.0,Female,,None,2019-03-25,120/80,,,
-James Taylor,70.0,Female,,Albuterol,2019-12-01,110/70,180.0,,123-456-7890
+James Taylor,70.0,Female,,Albuterol,2019-12-01,110/70,180.0,,
 Laura Martinez,40.0,Female,Asthma,Albuterol,2019-12-01,140/90,200.0,,
-Michael Wilson,,Female,Asthma,None,2020-02-20,120/80,160.0,,123-456-7890
+Michael Wilson,,Female,Asthma,None,2020-02-20,120/80,160.0,,
 Jane Smith,40.0,Female,Asthma,Atorvastatin,2019-12-01,110/70,,,
-Michael Wilson,60.0,Male,Diabetes,Metformin,2019-12-01,140/90,220.0,,098-765-4321
+Michael Wilson,60.0,Male,Diabetes,Metformin,2019-12-01,140/90,220.0,,
 Laura Martinez,25.0,Other,Diabetes,Metformin,2019-12-01,130/85,,,
-Mary Clark,25.0,Male,Heart Disease,Albuterol,2019-03-25,140/90,220.0,,123-456-7890
-James Taylor,,Female,Asthma,None,2019-12-01,,,,123-456-7890
-James Taylor,25.0,Female,,Metformin,2019-12-01,140/90,220.0,,123-456-7890
-John Doe,25.0,Female,Hypertension,Metformin,2019-12-01,,180.0,,098-765-4321
-James Taylor,,Male,Heart Disease,Atorvastatin,2020-01-15,140/90,200.0,,123-456-7890
+Mary Clark,25.0,Male,Heart Disease,Albuterol,2019-03-25,140/90,220.0,,
+James Taylor,,Female,Asthma,None,2019-12-01,,,,
+James Taylor,25.0,Female,,Metformin,2019-12-01,140/90,220.0,,
+John Doe,25.0,Female,Hypertension,Metformin,2019-12-01,,180.0,,
+James Taylor,,Male,Heart Disease,Atorvastatin,2020-01-15,140/90,200.0,,
 David Lee,70.0,Male,Diabetes,Lisinopril,2019-03-25,,180.0,,
 James Taylor,70.0,Female,Heart Disease,Albuterol,2020-02-20,130/85,200.0,,
-Laura Martinez,,Male,Heart Disease,Albuterol,2020-01-15,110/70,180.0,,123-456-7890
+Laura Martinez,,Male,Heart Disease,Albuterol,2020-01-15,110/70,180.0,,
 John Doe,60.0,Male,Heart Disease,Lisinopril,2018-04-05,,180.0,,
 Laura Martinez,25.0,Female,Heart Disease,Metformin,2019-03-25,,,,
 Laura Martinez,25.0,Male,Hypertension,Atorvastatin,2019-03-25,130/85,160.0,,
-Robert Brown,60.0,Other,Asthma,Atorvastatin,2018-04-05,,220.0,,123-456-7890
+Robert Brown,60.0,Other,Asthma,Atorvastatin,2018-04-05,,220.0,,
 John Doe,70.0,Other,,Albuterol,2018-04-05,120/80,220.0,,
 Laura Martinez,35.0,Other,Heart Disease,Atorvastatin,2018-04-05,130/85,220.0,,
-Robert Brown,35.0,Other,Heart Disease,Lisinopril,2020-02-20,120/80,200.0,,098-765-4321
-Robert Brown,35.0,Female,Heart Disease,Metformin,2019-12-01,130/85,220.0,,123-456-7890
-John Doe,70.0,Female,Asthma,Lisinopril,2019-03-25,,220.0,,098-765-4321
+Robert Brown,35.0,Other,Heart Disease,Lisinopril,2020-02-20,120/80,200.0,,
+Robert Brown,35.0,Female,Heart Disease,Metformin,2019-12-01,130/85,220.0,,
+John Doe,70.0,Female,Asthma,Lisinopril,2019-03-25,,220.0,,
 Michael Wilson,70.0,Female,Diabetes,None,2019-12-01,120/80,,,
-Mary Clark,60.0,Other,Diabetes,Albuterol,2019-12-01,,180.0,,098-765-4321
-David Lee,25.0,Other,Hypertension,Atorvastatin,2018-04-05,130/85,220.0,,123-456-7890
-Mary Clark,60.0,Male,Diabetes,None,2020-02-20,,160.0,,123-456-7890
+Mary Clark,60.0,Other,Diabetes,Albuterol,2019-12-01,,180.0,,
+David Lee,25.0,Other,Hypertension,Atorvastatin,2018-04-05,130/85,220.0,,
+Mary Clark,60.0,Male,Diabetes,None,2020-02-20,,160.0,,
 James Taylor,60.0,Male,Heart Disease,Atorvastatin,2020-01-15,120/80,220.0,,
-David Lee,70.0,Other,Heart Disease,Metformin,2020-02-20,120/80,200.0,,123-456-7890
+David Lee,70.0,Other,Heart Disease,Metformin,2020-02-20,120/80,200.0,,
 James Taylor,35.0,Other,Heart Disease,Metformin,2019-12-01,,200.0,,
 Laura Martinez,40.0,Other,Hypertension,Metformin,2020-02-20,140/90,200.0,,
-Jane Smith,25.0,Other,Heart Disease,Atorvastatin,2018-04-05,130/85,220.0,,123-456-7890
+Jane Smith,25.0,Other,Heart Disease,Atorvastatin,2018-04-05,130/85,220.0,,
 John Doe,70.0,Male,Diabetes,None,2020-01-15,130/85,,,
 David Lee,35.0,Other,Asthma,Metformin,2018-04-05,,160.0,,
-David Lee,40.0,Male,Asthma,None,2020-01-15,140/90,220.0,,123-456-7890
+David Lee,40.0,Male,Asthma,None,2020-01-15,140/90,220.0,,
 Laura Martinez,40.0,Other,,Atorvastatin,2019-12-01,120/80,,,
 Michael Wilson,70.0,Other,Diabetes,None,2020-01-15,110/70,,,
 Robert Brown,,Other,Heart Disease,Atorvastatin,2020-01-15,110/70,220.0,,
@@ -110,200 +110,200 @@ Laura Martinez,25.0,Male,Asthma,Atorvastatin,2020-01-15,,220.0,,
 Sarah Johnson,40.0,Male,Diabetes,Albuterol,2020-02-20,140/90,,,
 Robert Brown,70.0,Female,Asthma,Atorvastatin,2020-02-20,140/90,,,
 John Doe,70.0,Other,Heart Disease,Atorvastatin,2019-12-01,130/85,,,
-Robert Brown,35.0,Female,Asthma,Lisinopril,2020-01-15,120/80,220.0,,123-456-7890
-Michael Wilson,,Female,,Metformin,2019-03-25,140/90,,,098-765-4321
-Robert Brown,25.0,Male,,Albuterol,2019-12-01,110/70,200.0,,123-456-7890
-John Doe,60.0,Male,Asthma,Albuterol,2020-01-15,120/80,220.0,,098-765-4321
-Michael Wilson,35.0,Female,Diabetes,Albuterol,2020-01-15,120/80,200.0,,098-765-4321
+Robert Brown,35.0,Female,Asthma,Lisinopril,2020-01-15,120/80,220.0,,
+Michael Wilson,,Female,,Metformin,2019-03-25,140/90,,,
+Robert Brown,25.0,Male,,Albuterol,2019-12-01,110/70,200.0,,
+John Doe,60.0,Male,Asthma,Albuterol,2020-01-15,120/80,220.0,,
+Michael Wilson,35.0,Female,Diabetes,Albuterol,2020-01-15,120/80,200.0,,
 Mary Clark,40.0,Other,Diabetes,Lisinopril,2020-02-20,,180.0,,
 David Lee,40.0,Male,Diabetes,Atorvastatin,2019-12-01,140/90,220.0,,
-David Lee,35.0,Other,Asthma,Metformin,2020-01-15,,180.0,,123-456-7890
+David Lee,35.0,Other,Asthma,Metformin,2020-01-15,,180.0,,
 James Taylor,70.0,Other,Diabetes,None,2020-01-15,140/90,,,
 Mary Clark,40.0,Female,Heart Disease,Atorvastatin,2019-12-01,130/85,,,
 Mary Clark,,Female,,Lisinopril,2019-03-25,,160.0,,
 Robert Brown,25.0,Female,Heart Disease,Atorvastatin,2019-12-01,,,,
 David Lee,,Female,Diabetes,Atorvastatin,2019-12-01,110/70,180.0,,
-John Doe,40.0,Male,Heart Disease,Lisinopril,2019-03-25,,,,123-456-7890
+John Doe,40.0,Male,Heart Disease,Lisinopril,2019-03-25,,,,
 Emily Davis,60.0,Male,Diabetes,Albuterol,2019-12-01,140/90,220.0,,
-Emily Davis,25.0,Female,Asthma,Albuterol,2020-01-15,110/70,,,123-456-7890
-Michael Wilson,25.0,Male,Heart Disease,Metformin,2019-12-01,,160.0,,098-765-4321
+Emily Davis,25.0,Female,Asthma,Albuterol,2020-01-15,110/70,,,
+Michael Wilson,25.0,Male,Heart Disease,Metformin,2019-12-01,,160.0,,
 David Lee,35.0,Female,Asthma,Metformin,2019-03-25,,,,
-David Lee,35.0,Other,Asthma,Albuterol,2018-04-05,130/85,180.0,,123-456-7890
+David Lee,35.0,Other,Asthma,Albuterol,2018-04-05,130/85,180.0,,
 Emily Davis,60.0,Other,Hypertension,None,2019-12-01,,180.0,,
 David Lee,70.0,Other,Diabetes,Atorvastatin,2020-02-20,120/80,,,
 Robert Brown,25.0,Female,,None,2020-01-15,110/70,180.0,,
 Sarah Johnson,60.0,Other,Diabetes,Atorvastatin,2020-01-15,120/80,180.0,,
 Jane Smith,35.0,Male,,Albuterol,2020-02-20,110/70,160.0,,
-Mary Clark,35.0,Other,Diabetes,Metformin,2020-02-20,130/85,220.0,,123-456-7890
+Mary Clark,35.0,Other,Diabetes,Metformin,2020-02-20,130/85,220.0,,
 James Taylor,25.0,Other,Asthma,Metformin,2019-12-01,,160.0,,
 Michael Wilson,,Other,Heart Disease,None,2020-02-20,,200.0,,
-Sarah Johnson,40.0,Male,Heart Disease,Metformin,2018-04-05,,160.0,,123-456-7890
-Emily Davis,35.0,Female,Hypertension,Albuterol,2019-03-25,110/70,,,098-765-4321
+Sarah Johnson,40.0,Male,Heart Disease,Metformin,2018-04-05,,160.0,,
+Emily Davis,35.0,Female,Hypertension,Albuterol,2019-03-25,110/70,,,
 Mary Clark,70.0,Male,,None,2020-02-20,,220.0,,
 David Lee,70.0,Female,,Atorvastatin,2020-02-20,120/80,,,
-James Taylor,35.0,Female,,Metformin,2018-04-05,,200.0,,123-456-7890
+James Taylor,35.0,Female,,Metformin,2018-04-05,,200.0,,
 David Lee,,Other,Asthma,Lisinopril,2020-01-15,130/85,220.0,,
 John Doe,,Female,,Metformin,2020-01-15,120/80,180.0,,
 John Doe,60.0,Male,Heart Disease,Atorvastatin,2019-12-01,,160.0,,
 James Taylor,70.0,Male,Asthma,None,2018-04-05,,,,
-James Taylor,60.0,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,098-765-4321
+James Taylor,60.0,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,
 Emily Davis,70.0,Other,,Lisinopril,2019-03-25,110/70,180.0,,
 James Taylor,40.0,Other,,Albuterol,2018-04-05,120/80,160.0,,
 Robert Brown,40.0,Male,Diabetes,Metformin,2019-03-25,140/90,180.0,,
-David Lee,25.0,Other,,None,2020-01-15,130/85,160.0,,123-456-7890
+David Lee,25.0,Other,,None,2020-01-15,130/85,160.0,,
 Sarah Johnson,60.0,Female,Diabetes,Albuterol,2019-03-25,110/70,220.0,,
 Laura Martinez,35.0,Female,Asthma,Atorvastatin,2019-03-25,120/80,180.0,,
-James Taylor,60.0,Male,Heart Disease,None,2018-04-05,,180.0,,123-456-7890
+James Taylor,60.0,Male,Heart Disease,None,2018-04-05,,180.0,,
 Michael Wilson,35.0,Female,Diabetes,Albuterol,2018-04-05,120/80,180.0,,
-John Doe,,Male,Hypertension,None,2019-03-25,,220.0,,123-456-7890
-Robert Brown,60.0,Female,Diabetes,Lisinopril,2020-02-20,110/70,200.0,,098-765-4321
-Mary Clark,,Male,,Lisinopril,2018-04-05,,160.0,,123-456-7890
+John Doe,,Male,Hypertension,None,2019-03-25,,220.0,,
+Robert Brown,60.0,Female,Diabetes,Lisinopril,2020-02-20,110/70,200.0,,
+Mary Clark,,Male,,Lisinopril,2018-04-05,,160.0,,
 Laura Martinez,40.0,Other,Asthma,Metformin,2019-12-01,130/85,180.0,,
 Sarah Johnson,40.0,Female,Asthma,Metformin,2019-12-01,,220.0,,
-Laura Martinez,25.0,Female,Diabetes,Lisinopril,2020-01-15,130/85,200.0,,123-456-7890
-James Taylor,60.0,Male,Heart Disease,None,2019-03-25,110/70,160.0,,123-456-7890
-Emily Davis,,Male,Hypertension,Lisinopril,2020-02-20,110/70,220.0,,123-456-7890
-John Doe,35.0,Female,Asthma,Metformin,2020-01-15,120/80,160.0,,123-456-7890
+Laura Martinez,25.0,Female,Diabetes,Lisinopril,2020-01-15,130/85,200.0,,
+James Taylor,60.0,Male,Heart Disease,None,2019-03-25,110/70,160.0,,
+Emily Davis,,Male,Hypertension,Lisinopril,2020-02-20,110/70,220.0,,
+John Doe,35.0,Female,Asthma,Metformin,2020-01-15,120/80,160.0,,
 John Doe,40.0,Male,,Lisinopril,2019-03-25,130/85,180.0,,
 Mary Clark,40.0,Female,,Lisinopril,2018-04-05,130/85,200.0,,
 Emily Davis,35.0,Other,Heart Disease,None,2019-12-01,140/90,220.0,,
-David Lee,,Male,Asthma,Albuterol,2020-02-20,140/90,200.0,,123-456-7890
+David Lee,,Male,Asthma,Albuterol,2020-02-20,140/90,200.0,,
 Jane Smith,,Female,Diabetes,Metformin,2019-12-01,140/90,180.0,,
 Robert Brown,60.0,Other,,None,2018-04-05,,200.0,,
-John Doe,60.0,Other,Heart Disease,Lisinopril,2019-03-25,140/90,200.0,,123-456-7890
-Michael Wilson,70.0,Female,Asthma,Lisinopril,2018-04-05,130/85,,,098-765-4321
-John Doe,70.0,Male,Asthma,Albuterol,2018-04-05,,200.0,,123-456-7890
-Laura Martinez,25.0,Female,Asthma,Metformin,2019-12-01,110/70,160.0,,098-765-4321
-John Doe,40.0,Other,Asthma,Metformin,2020-02-20,120/80,220.0,,123-456-7890
-John Doe,60.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,,,098-765-4321
-Jane Smith,,Male,,Metformin,2019-12-01,110/70,220.0,,098-765-4321
-Jane Smith,35.0,Other,Heart Disease,Albuterol,2020-02-20,130/85,220.0,,123-456-7890
-Sarah Johnson,,Female,Asthma,Atorvastatin,2019-03-25,120/80,180.0,,098-765-4321
+John Doe,60.0,Other,Heart Disease,Lisinopril,2019-03-25,140/90,200.0,,
+Michael Wilson,70.0,Female,Asthma,Lisinopril,2018-04-05,130/85,,,
+John Doe,70.0,Male,Asthma,Albuterol,2018-04-05,,200.0,,
+Laura Martinez,25.0,Female,Asthma,Metformin,2019-12-01,110/70,160.0,,
+John Doe,40.0,Other,Asthma,Metformin,2020-02-20,120/80,220.0,,
+John Doe,60.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,,,
+Jane Smith,,Male,,Metformin,2019-12-01,110/70,220.0,,
+Jane Smith,35.0,Other,Heart Disease,Albuterol,2020-02-20,130/85,220.0,,
+Sarah Johnson,,Female,Asthma,Atorvastatin,2019-03-25,120/80,180.0,,
 David Lee,40.0,Male,Hypertension,Atorvastatin,2019-03-25,110/70,180.0,,
 Michael Wilson,70.0,Other,Hypertension,Lisinopril,2020-01-15,120/80,,,
 John Doe,,Male,Heart Disease,Lisinopril,2019-12-01,140/90,180.0,,
-John Doe,25.0,Other,Diabetes,Metformin,2020-02-20,130/85,180.0,,098-765-4321
-Robert Brown,40.0,Female,Diabetes,Atorvastatin,2018-04-05,120/80,180.0,,098-765-4321
+John Doe,25.0,Other,Diabetes,Metformin,2020-02-20,130/85,180.0,,
+Robert Brown,40.0,Female,Diabetes,Atorvastatin,2018-04-05,120/80,180.0,,
 Jane Smith,70.0,Male,Diabetes,Lisinopril,2019-03-25,110/70,220.0,,
-Michael Wilson,35.0,Other,Hypertension,Albuterol,2020-02-20,140/90,,,098-765-4321
+Michael Wilson,35.0,Other,Hypertension,Albuterol,2020-02-20,140/90,,,
 Mary Clark,70.0,Male,Diabetes,Lisinopril,2019-12-01,140/90,220.0,,
-Sarah Johnson,25.0,Male,,Lisinopril,2020-01-15,110/70,160.0,,123-456-7890
+Sarah Johnson,25.0,Male,,Lisinopril,2020-01-15,110/70,160.0,,
 David Lee,40.0,Female,Asthma,Atorvastatin,2019-03-25,110/70,220.0,,
 Emily Davis,35.0,Male,Hypertension,Atorvastatin,2020-02-20,120/80,160.0,,
 David Lee,25.0,Other,Heart Disease,None,2020-02-20,,200.0,,
-Laura Martinez,70.0,Other,Heart Disease,Albuterol,2020-02-20,140/90,200.0,,098-765-4321
+Laura Martinez,70.0,Other,Heart Disease,Albuterol,2020-02-20,140/90,200.0,,
 John Doe,25.0,Other,Asthma,Atorvastatin,2019-12-01,120/80,160.0,,
-Sarah Johnson,40.0,Other,Hypertension,Metformin,2019-12-01,110/70,160.0,,123-456-7890
+Sarah Johnson,40.0,Other,Hypertension,Metformin,2019-12-01,110/70,160.0,,
 Laura Martinez,60.0,Female,Diabetes,Albuterol,2019-12-01,120/80,220.0,,
-Michael Wilson,25.0,Male,Diabetes,Albuterol,2018-04-05,110/70,160.0,,123-456-7890
-Emily Davis,25.0,Female,,Atorvastatin,2020-02-20,130/85,,,123-456-7890
-Jane Smith,70.0,Male,,Albuterol,2019-03-25,110/70,200.0,,098-765-4321
-Sarah Johnson,70.0,Male,Diabetes,Atorvastatin,2019-12-01,110/70,200.0,,123-456-7890
+Michael Wilson,25.0,Male,Diabetes,Albuterol,2018-04-05,110/70,160.0,,
+Emily Davis,25.0,Female,,Atorvastatin,2020-02-20,130/85,,,
+Jane Smith,70.0,Male,,Albuterol,2019-03-25,110/70,200.0,,
+Sarah Johnson,70.0,Male,Diabetes,Atorvastatin,2019-12-01,110/70,200.0,,
 Sarah Johnson,35.0,Male,Heart Disease,Lisinopril,2019-12-01,110/70,160.0,,
 John Doe,70.0,Female,Heart Disease,None,2020-02-20,,180.0,,
 James Taylor,,Male,,Lisinopril,2019-12-01,110/70,180.0,,
-Sarah Johnson,40.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,160.0,,098-765-4321
+Sarah Johnson,40.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,160.0,,
 Robert Brown,40.0,Other,Diabetes,Atorvastatin,2018-04-05,140/90,,,
 Emily Davis,60.0,Other,,Lisinopril,2019-12-01,120/80,180.0,,
 Emily Davis,60.0,Male,,Metformin,2020-02-20,,160.0,,
 Robert Brown,40.0,Female,Diabetes,Metformin,2020-02-20,120/80,,,
 Mary Clark,60.0,Other,Diabetes,Metformin,2020-02-20,140/90,,,
-Robert Brown,35.0,Female,Heart Disease,Atorvastatin,2020-01-15,140/90,220.0,,098-765-4321
-Robert Brown,70.0,Female,Asthma,Albuterol,2019-12-01,130/85,,,123-456-7890
+Robert Brown,35.0,Female,Heart Disease,Atorvastatin,2020-01-15,140/90,220.0,,
+Robert Brown,70.0,Female,Asthma,Albuterol,2019-12-01,130/85,,,
 Emily Davis,40.0,Male,Asthma,Atorvastatin,2020-02-20,110/70,180.0,,
 David Lee,60.0,Other,Diabetes,Albuterol,2018-04-05,140/90,180.0,,
-Emily Davis,40.0,Male,Hypertension,Lisinopril,2019-03-25,120/80,160.0,,123-456-7890
+Emily Davis,40.0,Male,Hypertension,Lisinopril,2019-03-25,120/80,160.0,,
 James Taylor,,Male,,None,2019-03-25,120/80,160.0,,
 John Doe,25.0,Other,,Albuterol,2020-02-20,110/70,,,
-Laura Martinez,70.0,Other,Diabetes,Metformin,2019-03-25,110/70,200.0,,123-456-7890
-David Lee,40.0,Female,Hypertension,Atorvastatin,2019-03-25,130/85,220.0,,123-456-7890
+Laura Martinez,70.0,Other,Diabetes,Metformin,2019-03-25,110/70,200.0,,
+David Lee,40.0,Female,Hypertension,Atorvastatin,2019-03-25,130/85,220.0,,
 Jane Smith,25.0,Other,Heart Disease,Lisinopril,2020-01-15,,200.0,,
-Laura Martinez,60.0,Female,Diabetes,Metformin,2018-04-05,120/80,,,098-765-4321
+Laura Martinez,60.0,Female,Diabetes,Metformin,2018-04-05,120/80,,,
 John Doe,25.0,Female,Diabetes,Lisinopril,2018-04-05,110/70,,,
 James Taylor,70.0,Female,,None,2020-01-15,120/80,200.0,,
-James Taylor,40.0,Other,Diabetes,Atorvastatin,2020-01-15,110/70,220.0,,098-765-4321
-Jane Smith,,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,123-456-7890
+James Taylor,40.0,Other,Diabetes,Atorvastatin,2020-01-15,110/70,220.0,,
+Jane Smith,,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,
 David Lee,60.0,Female,Diabetes,None,2019-12-01,120/80,160.0,,
 Mary Clark,40.0,Male,,Atorvastatin,2019-03-25,140/90,180.0,,
 Robert Brown,70.0,Male,Heart Disease,Albuterol,2020-01-15,120/80,160.0,,
-David Lee,60.0,Other,Heart Disease,Lisinopril,2018-04-05,,180.0,,098-765-4321
+David Lee,60.0,Other,Heart Disease,Lisinopril,2018-04-05,,180.0,,
 Mary Clark,35.0,Male,Diabetes,Metformin,2019-03-25,130/85,,,
-James Taylor,25.0,Male,,None,2019-12-01,140/90,220.0,,098-765-4321
-Emily Davis,70.0,Other,Heart Disease,Albuterol,2019-03-25,110/70,200.0,,123-456-7890
-John Doe,35.0,Female,Heart Disease,Metformin,2020-02-20,,220.0,,098-765-4321
-Jane Smith,40.0,Male,Heart Disease,Metformin,2019-03-25,120/80,200.0,,098-765-4321
+James Taylor,25.0,Male,,None,2019-12-01,140/90,220.0,,
+Emily Davis,70.0,Other,Heart Disease,Albuterol,2019-03-25,110/70,200.0,,
+John Doe,35.0,Female,Heart Disease,Metformin,2020-02-20,,220.0,,
+Jane Smith,40.0,Male,Heart Disease,Metformin,2019-03-25,120/80,200.0,,
 John Doe,,Other,,None,2020-01-15,140/90,160.0,,
 Michael Wilson,60.0,Male,,Albuterol,2018-04-05,120/80,160.0,,
 Michael Wilson,25.0,Male,Diabetes,Metformin,2018-04-05,120/80,200.0,,
 David Lee,60.0,Female,Asthma,Metformin,2020-01-15,120/80,220.0,,
-James Taylor,40.0,Male,Heart Disease,Albuterol,2020-02-20,130/85,200.0,,098-765-4321
+James Taylor,40.0,Male,Heart Disease,Albuterol,2020-02-20,130/85,200.0,,
 James Taylor,60.0,Other,Asthma,Atorvastatin,2020-01-15,130/85,,,
 Robert Brown,25.0,Male,,Metformin,2019-03-25,110/70,160.0,,
 Robert Brown,40.0,Female,,Lisinopril,2020-01-15,140/90,,,
 Robert Brown,60.0,Female,,Albuterol,2020-01-15,,160.0,,
 Emily Davis,,Other,Asthma,Metformin,2020-02-20,,160.0,,
 Laura Martinez,70.0,Female,,None,2019-03-25,,180.0,,
-Sarah Johnson,40.0,Male,Diabetes,Lisinopril,2019-12-01,120/80,,,123-456-7890
-Laura Martinez,70.0,Female,,Metformin,2019-12-01,130/85,,,098-765-4321
+Sarah Johnson,40.0,Male,Diabetes,Lisinopril,2019-12-01,120/80,,,
+Laura Martinez,70.0,Female,,Metformin,2019-12-01,130/85,,,
 John Doe,40.0,Other,Hypertension,Lisinopril,2018-04-05,140/90,180.0,,
 Laura Martinez,,Female,Asthma,Lisinopril,2020-01-15,120/80,220.0,,
 Emily Davis,70.0,Female,Hypertension,Atorvastatin,2018-04-05,130/85,,,
 John Doe,35.0,Female,,Lisinopril,2020-02-20,130/85,200.0,,
 Laura Martinez,25.0,Other,Diabetes,Atorvastatin,2019-12-01,140/90,180.0,,
 Emily Davis,35.0,Female,Heart Disease,Albuterol,2020-01-15,140/90,,,
-Sarah Johnson,60.0,Female,,Atorvastatin,2020-02-20,140/90,220.0,,098-765-4321
-Laura Martinez,,Male,Diabetes,None,2020-02-20,120/80,,,098-765-4321
-Emily Davis,35.0,Other,Asthma,Metformin,2020-01-15,110/70,160.0,,123-456-7890
-Robert Brown,40.0,Female,Hypertension,Albuterol,2020-02-20,140/90,200.0,,123-456-7890
-James Taylor,60.0,Other,Hypertension,Albuterol,2020-01-15,110/70,180.0,,123-456-7890
-Robert Brown,60.0,Female,Hypertension,None,2020-01-15,120/80,160.0,,098-765-4321
+Sarah Johnson,60.0,Female,,Atorvastatin,2020-02-20,140/90,220.0,,
+Laura Martinez,,Male,Diabetes,None,2020-02-20,120/80,,,
+Emily Davis,35.0,Other,Asthma,Metformin,2020-01-15,110/70,160.0,,
+Robert Brown,40.0,Female,Hypertension,Albuterol,2020-02-20,140/90,200.0,,
+James Taylor,60.0,Other,Hypertension,Albuterol,2020-01-15,110/70,180.0,,
+Robert Brown,60.0,Female,Hypertension,None,2020-01-15,120/80,160.0,,
 James Taylor,35.0,Female,Asthma,Atorvastatin,2019-03-25,110/70,220.0,,
-Jane Smith,35.0,Female,Diabetes,Metformin,2018-04-05,,160.0,,098-765-4321
-Jane Smith,,Male,Asthma,Atorvastatin,2020-02-20,110/70,160.0,,098-765-4321
-Jane Smith,25.0,Male,Hypertension,Lisinopril,2020-02-20,140/90,220.0,,098-765-4321
-Sarah Johnson,35.0,Male,,Atorvastatin,2019-03-25,120/80,160.0,,098-765-4321
+Jane Smith,35.0,Female,Diabetes,Metformin,2018-04-05,,160.0,,
+Jane Smith,,Male,Asthma,Atorvastatin,2020-02-20,110/70,160.0,,
+Jane Smith,25.0,Male,Hypertension,Lisinopril,2020-02-20,140/90,220.0,,
+Sarah Johnson,35.0,Male,,Atorvastatin,2019-03-25,120/80,160.0,,
 Robert Brown,35.0,Other,Heart Disease,Albuterol,2019-03-25,140/90,180.0,,
-James Taylor,70.0,Other,Asthma,Metformin,2019-03-25,,,,123-456-7890
+James Taylor,70.0,Other,Asthma,Metformin,2019-03-25,,,,
 Emily Davis,40.0,Male,Asthma,Atorvastatin,2019-12-01,140/90,160.0,,
-John Doe,70.0,Other,Diabetes,Metformin,2019-12-01,140/90,180.0,,123-456-7890
-Emily Davis,70.0,Female,Diabetes,Metformin,2019-12-01,140/90,,,123-456-7890
+John Doe,70.0,Other,Diabetes,Metformin,2019-12-01,140/90,180.0,,
+Emily Davis,70.0,Female,Diabetes,Metformin,2019-12-01,140/90,,,
 John Doe,60.0,Female,Asthma,Lisinopril,2020-01-15,130/85,,,
-Michael Wilson,25.0,Female,Hypertension,Lisinopril,2020-02-20,,160.0,,098-765-4321
+Michael Wilson,25.0,Female,Hypertension,Lisinopril,2020-02-20,,160.0,,
 Emily Davis,40.0,Male,Heart Disease,Albuterol,2018-04-05,140/90,180.0,,
 Laura Martinez,,Other,Diabetes,None,2020-01-15,140/90,160.0,,
-Laura Martinez,,Male,Hypertension,Metformin,2020-02-20,140/90,220.0,,123-456-7890
+Laura Martinez,,Male,Hypertension,Metformin,2020-02-20,140/90,220.0,,
 David Lee,35.0,Other,,None,2020-02-20,120/80,,,
 Robert Brown,35.0,Female,Diabetes,Albuterol,2019-03-25,130/85,160.0,,
-John Doe,,Male,Hypertension,Metformin,2019-03-25,120/80,,,098-765-4321
-John Doe,35.0,Other,Hypertension,Metformin,2020-01-15,130/85,180.0,,123-456-7890
+John Doe,,Male,Hypertension,Metformin,2019-03-25,120/80,,,
+John Doe,35.0,Other,Hypertension,Metformin,2020-01-15,130/85,180.0,,
 Robert Brown,25.0,Other,Heart Disease,None,2019-03-25,140/90,200.0,,
 Sarah Johnson,70.0,Female,Heart Disease,Atorvastatin,2020-02-20,,160.0,,
 David Lee,35.0,Male,,Lisinopril,2019-03-25,110/70,160.0,,
-Sarah Johnson,60.0,Male,Hypertension,Atorvastatin,2019-12-01,110/70,,,123-456-7890
+Sarah Johnson,60.0,Male,Hypertension,Atorvastatin,2019-12-01,110/70,,,
 Sarah Johnson,35.0,Male,Hypertension,None,2019-03-25,140/90,180.0,,
 Sarah Johnson,40.0,Female,Heart Disease,Lisinopril,2020-02-20,120/80,220.0,,
-Robert Brown,25.0,Male,Diabetes,Atorvastatin,2020-01-15,,180.0,,123-456-7890
+Robert Brown,25.0,Male,Diabetes,Atorvastatin,2020-01-15,,180.0,,
 Sarah Johnson,40.0,Female,Diabetes,Lisinopril,2018-04-05,130/85,160.0,,
 Laura Martinez,40.0,Female,Asthma,Metformin,2019-03-25,140/90,220.0,,
-Jane Smith,60.0,Female,Heart Disease,Atorvastatin,2020-02-20,,180.0,,098-765-4321
+Jane Smith,60.0,Female,Heart Disease,Atorvastatin,2020-02-20,,180.0,,
 Michael Wilson,25.0,Other,Asthma,Lisinopril,2018-04-05,,200.0,,
 John Doe,25.0,Male,Heart Disease,Lisinopril,2018-04-05,130/85,,,
 John Doe,25.0,Male,,Lisinopril,2019-12-01,,180.0,,
-Michael Wilson,25.0,Female,Hypertension,Atorvastatin,2018-04-05,120/80,180.0,,123-456-7890
+Michael Wilson,25.0,Female,Hypertension,Atorvastatin,2018-04-05,120/80,180.0,,
 Robert Brown,25.0,Female,,Albuterol,2020-02-20,120/80,200.0,,
 Emily Davis,60.0,Male,Heart Disease,Atorvastatin,2020-02-20,120/80,160.0,,
-Robert Brown,35.0,Female,Hypertension,None,2019-03-25,,,,098-765-4321
-John Doe,40.0,Male,Diabetes,Atorvastatin,2019-03-25,120/80,180.0,,098-765-4321
-John Doe,25.0,Other,Diabetes,Lisinopril,2019-03-25,130/85,220.0,,098-765-4321
+Robert Brown,35.0,Female,Hypertension,None,2019-03-25,,,,
+John Doe,40.0,Male,Diabetes,Atorvastatin,2019-03-25,120/80,180.0,,
+John Doe,25.0,Other,Diabetes,Lisinopril,2019-03-25,130/85,220.0,,
 Michael Wilson,35.0,Female,Asthma,Metformin,2018-04-05,,180.0,,
 Sarah Johnson,35.0,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,,,
 Robert Brown,40.0,Female,Heart Disease,Atorvastatin,2019-12-01,,180.0,,
-James Taylor,60.0,Male,Diabetes,Lisinopril,2019-03-25,130/85,200.0,,123-456-7890
+James Taylor,60.0,Male,Diabetes,Lisinopril,2019-03-25,130/85,200.0,,
 Michael Wilson,,Male,,Metformin,2020-01-15,110/70,180.0,,
 Laura Martinez,,Female,Hypertension,Metformin,2019-12-01,,180.0,,
 John Doe,35.0,Other,,None,2020-01-15,120/80,220.0,,
 Michael Wilson,70.0,Male,,Atorvastatin,2018-04-05,140/90,200.0,,
-Robert Brown,70.0,Male,Diabetes,Metformin,2019-12-01,140/90,200.0,,098-765-4321
+Robert Brown,70.0,Male,Diabetes,Metformin,2019-12-01,140/90,200.0,,
 John Doe,40.0,Male,Diabetes,Metformin,2019-12-01,120/80,180.0,,
 Emily Davis,,Other,Diabetes,Albuterol,2020-02-20,140/90,220.0,,
 Michael Wilson,35.0,Other,Asthma,Albuterol,2018-04-05,140/90,180.0,,
@@ -312,17 +312,17 @@ John Doe,,Other,Heart Disease,None,2019-12-01,120/80,,,
 Robert Brown,35.0,Female,Hypertension,Metformin,2018-04-05,,,,
 Jane Smith,35.0,Female,Asthma,Lisinopril,2019-12-01,,220.0,,
 James Taylor,25.0,Other,Heart Disease,Atorvastatin,2020-02-20,120/80,160.0,,
-Mary Clark,60.0,Female,,None,2019-12-01,130/85,,,098-765-4321
+Mary Clark,60.0,Female,,None,2019-12-01,130/85,,,
 Sarah Johnson,25.0,Other,Diabetes,Lisinopril,2018-04-05,140/90,160.0,,
-Mary Clark,40.0,Female,,None,2018-04-05,,200.0,,098-765-4321
+Mary Clark,40.0,Female,,None,2018-04-05,,200.0,,
 Robert Brown,25.0,Other,Hypertension,Lisinopril,2019-12-01,140/90,,,
 Laura Martinez,25.0,Other,Asthma,Atorvastatin,2019-12-01,110/70,,,
-Laura Martinez,,Female,Asthma,Atorvastatin,2019-12-01,120/80,220.0,,098-765-4321
+Laura Martinez,,Female,Asthma,Atorvastatin,2019-12-01,120/80,220.0,,
 Jane Smith,70.0,Male,Hypertension,Albuterol,2019-03-25,130/85,160.0,,
 Sarah Johnson,35.0,Female,Heart Disease,Lisinopril,2018-04-05,110/70,,,
-David Lee,60.0,Other,Heart Disease,Albuterol,2018-04-05,110/70,,,098-765-4321
+David Lee,60.0,Other,Heart Disease,Albuterol,2018-04-05,110/70,,,
 Jane Smith,25.0,Male,Asthma,Lisinopril,2019-03-25,110/70,220.0,,
-Mary Clark,60.0,Female,Asthma,Albuterol,2019-12-01,120/80,220.0,,123-456-7890
+Mary Clark,60.0,Female,Asthma,Albuterol,2019-12-01,120/80,220.0,,
 Jane Smith,70.0,Female,Diabetes,Atorvastatin,2020-02-20,,160.0,,
 Mary Clark,70.0,Female,Heart Disease,None,2019-12-01,120/80,200.0,,
 John Doe,25.0,Male,Hypertension,Albuterol,2019-12-01,,200.0,,
@@ -330,277 +330,277 @@ Laura Martinez,40.0,Other,Heart Disease,Lisinopril,2019-03-25,110/70,180.0,,
 John Doe,25.0,Female,Diabetes,Lisinopril,2018-04-05,110/70,,,
 James Taylor,,Female,Asthma,Atorvastatin,2019-12-01,130/85,160.0,,
 Sarah Johnson,35.0,Female,Asthma,Lisinopril,2018-04-05,,,,
-David Lee,40.0,Female,Diabetes,Metformin,2020-01-15,110/70,160.0,,098-765-4321
-Mary Clark,25.0,Female,Hypertension,None,2018-04-05,140/90,160.0,,123-456-7890
+David Lee,40.0,Female,Diabetes,Metformin,2020-01-15,110/70,160.0,,
+Mary Clark,25.0,Female,Hypertension,None,2018-04-05,140/90,160.0,,
 David Lee,60.0,Other,Asthma,Albuterol,2020-02-20,130/85,160.0,,
-Mary Clark,40.0,Other,,None,2020-02-20,120/80,,,098-765-4321
-Robert Brown,40.0,Female,Asthma,Atorvastatin,2019-12-01,130/85,220.0,,123-456-7890
-Jane Smith,25.0,Male,,Albuterol,2018-04-05,140/90,,,123-456-7890
-James Taylor,40.0,Other,Diabetes,Albuterol,2019-12-01,,160.0,,123-456-7890
-Laura Martinez,60.0,Male,Diabetes,Metformin,2019-03-25,120/80,180.0,,098-765-4321
+Mary Clark,40.0,Other,,None,2020-02-20,120/80,,,
+Robert Brown,40.0,Female,Asthma,Atorvastatin,2019-12-01,130/85,220.0,,
+Jane Smith,25.0,Male,,Albuterol,2018-04-05,140/90,,,
+James Taylor,40.0,Other,Diabetes,Albuterol,2019-12-01,,160.0,,
+Laura Martinez,60.0,Male,Diabetes,Metformin,2019-03-25,120/80,180.0,,
 Mary Clark,70.0,Other,Asthma,Atorvastatin,2020-02-20,120/80,200.0,,
 David Lee,40.0,Female,Heart Disease,Lisinopril,2019-12-01,,160.0,,
-James Taylor,70.0,Other,,Metformin,2019-03-25,130/85,180.0,,123-456-7890
-Emily Davis,60.0,Female,Hypertension,Metformin,2019-12-01,110/70,220.0,,098-765-4321
-Emily Davis,25.0,Other,Asthma,None,2018-04-05,130/85,160.0,,123-456-7890
+James Taylor,70.0,Other,,Metformin,2019-03-25,130/85,180.0,,
+Emily Davis,60.0,Female,Hypertension,Metformin,2019-12-01,110/70,220.0,,
+Emily Davis,25.0,Other,Asthma,None,2018-04-05,130/85,160.0,,
 John Doe,35.0,Female,Hypertension,None,2018-04-05,140/90,180.0,,
 Laura Martinez,40.0,Female,Asthma,None,2018-04-05,110/70,160.0,,
 Robert Brown,35.0,Female,Heart Disease,Metformin,2018-04-05,130/85,,,
-David Lee,60.0,Female,Heart Disease,Lisinopril,2020-01-15,,180.0,,123-456-7890
+David Lee,60.0,Female,Heart Disease,Lisinopril,2020-01-15,,180.0,,
 Jane Smith,40.0,Male,Heart Disease,Albuterol,2019-03-25,140/90,,,
 Jane Smith,70.0,Female,Heart Disease,None,2019-03-25,140/90,,,
-David Lee,,Male,Diabetes,Lisinopril,2018-04-05,140/90,180.0,,098-765-4321
+David Lee,,Male,Diabetes,Lisinopril,2018-04-05,140/90,180.0,,
 Sarah Johnson,35.0,Male,Diabetes,Atorvastatin,2020-01-15,110/70,200.0,,
-Robert Brown,40.0,Female,,None,2018-04-05,120/80,180.0,,098-765-4321
-James Taylor,35.0,Male,Hypertension,Albuterol,2020-01-15,110/70,200.0,,098-765-4321
-Mary Clark,40.0,Other,Asthma,Atorvastatin,2018-04-05,130/85,160.0,,123-456-7890
-Sarah Johnson,25.0,Female,Asthma,Atorvastatin,2020-02-20,120/80,160.0,,123-456-7890
+Robert Brown,40.0,Female,,None,2018-04-05,120/80,180.0,,
+James Taylor,35.0,Male,Hypertension,Albuterol,2020-01-15,110/70,200.0,,
+Mary Clark,40.0,Other,Asthma,Atorvastatin,2018-04-05,130/85,160.0,,
+Sarah Johnson,25.0,Female,Asthma,Atorvastatin,2020-02-20,120/80,160.0,,
 Mary Clark,70.0,Male,Diabetes,Albuterol,2020-02-20,130/85,180.0,,
 Mary Clark,35.0,Female,Asthma,None,2019-12-01,120/80,160.0,,
 Sarah Johnson,,Female,Diabetes,Metformin,2018-04-05,110/70,220.0,,
 John Doe,,Female,,Albuterol,2019-03-25,140/90,,,
-Emily Davis,60.0,Male,Hypertension,Albuterol,2019-12-01,,,,098-765-4321
-Mary Clark,40.0,Other,,Albuterol,2020-02-20,140/90,200.0,,098-765-4321
-Sarah Johnson,35.0,Other,Heart Disease,Atorvastatin,2018-04-05,110/70,160.0,,123-456-7890
+Emily Davis,60.0,Male,Hypertension,Albuterol,2019-12-01,,,,
+Mary Clark,40.0,Other,,Albuterol,2020-02-20,140/90,200.0,,
+Sarah Johnson,35.0,Other,Heart Disease,Atorvastatin,2018-04-05,110/70,160.0,,
 Sarah Johnson,60.0,Male,Heart Disease,Lisinopril,2019-12-01,120/80,200.0,,
-Michael Wilson,35.0,Female,Heart Disease,Metformin,2018-04-05,140/90,,,123-456-7890
+Michael Wilson,35.0,Female,Heart Disease,Metformin,2018-04-05,140/90,,,
 John Doe,40.0,Male,,None,2020-02-20,110/70,,,
 Laura Martinez,,Male,Asthma,None,2019-12-01,130/85,160.0,,
 Michael Wilson,25.0,Male,Hypertension,Lisinopril,2020-02-20,,220.0,,
 Michael Wilson,,Female,Heart Disease,Albuterol,2020-01-15,140/90,220.0,,
-David Lee,60.0,Male,Heart Disease,Metformin,2020-02-20,120/80,160.0,,123-456-7890
-Emily Davis,70.0,Female,Heart Disease,None,2018-04-05,130/85,160.0,,123-456-7890
+David Lee,60.0,Male,Heart Disease,Metformin,2020-02-20,120/80,160.0,,
+Emily Davis,70.0,Female,Heart Disease,None,2018-04-05,130/85,160.0,,
 Sarah Johnson,25.0,Male,Hypertension,None,2019-03-25,110/70,200.0,,
 Emily Davis,60.0,Other,Heart Disease,Albuterol,2020-02-20,,160.0,,
-Robert Brown,40.0,Male,Hypertension,Lisinopril,2019-03-25,120/80,220.0,,123-456-7890
+Robert Brown,40.0,Male,Hypertension,Lisinopril,2019-03-25,120/80,220.0,,
 David Lee,25.0,Male,Heart Disease,Metformin,2020-01-15,110/70,160.0,,
 Laura Martinez,60.0,Other,,Lisinopril,2019-12-01,110/70,200.0,,
 Emily Davis,40.0,Female,,Lisinopril,2019-12-01,140/90,200.0,,
 Jane Smith,,Female,Hypertension,Metformin,2019-03-25,140/90,200.0,,
-Mary Clark,70.0,Male,,Metformin,2019-12-01,120/80,200.0,,098-765-4321
+Mary Clark,70.0,Male,,Metformin,2019-12-01,120/80,200.0,,
 Robert Brown,40.0,Other,Hypertension,None,2020-02-20,110/70,180.0,,
 John Doe,35.0,Female,,None,2019-03-25,140/90,160.0,,
-Laura Martinez,40.0,Male,,Metformin,2018-04-05,,,,123-456-7890
-Robert Brown,40.0,Other,Hypertension,Atorvastatin,2020-02-20,,160.0,,098-765-4321
+Laura Martinez,40.0,Male,,Metformin,2018-04-05,,,,
+Robert Brown,40.0,Other,Hypertension,Atorvastatin,2020-02-20,,160.0,,
 Mary Clark,70.0,Female,Asthma,None,2020-02-20,110/70,180.0,,
-David Lee,35.0,Female,,Atorvastatin,2020-02-20,140/90,200.0,,123-456-7890
-Mary Clark,60.0,Other,Heart Disease,Metformin,2018-04-05,120/80,180.0,,098-765-4321
+David Lee,35.0,Female,,Atorvastatin,2020-02-20,140/90,200.0,,
+Mary Clark,60.0,Other,Heart Disease,Metformin,2018-04-05,120/80,180.0,,
 Michael Wilson,60.0,Other,Asthma,None,2020-01-15,120/80,220.0,,
-Mary Clark,40.0,Other,Hypertension,Lisinopril,2019-12-01,120/80,220.0,,123-456-7890
+Mary Clark,40.0,Other,Hypertension,Lisinopril,2019-12-01,120/80,220.0,,
 Michael Wilson,35.0,Other,Asthma,Metformin,2019-03-25,,160.0,,
 David Lee,35.0,Male,Diabetes,Albuterol,2020-01-15,140/90,160.0,,
-James Taylor,70.0,Other,Diabetes,Atorvastatin,2019-03-25,140/90,,,098-765-4321
-Michael Wilson,,Female,,Metformin,2019-12-01,,,,123-456-7890
+James Taylor,70.0,Other,Diabetes,Atorvastatin,2019-03-25,140/90,,,
+Michael Wilson,,Female,,Metformin,2019-12-01,,,,
 John Doe,60.0,Female,,Metformin,2018-04-05,120/80,220.0,,
 Mary Clark,70.0,Male,Heart Disease,None,2020-02-20,120/80,200.0,,
 Mary Clark,25.0,Female,Asthma,None,2020-02-20,110/70,180.0,,
-John Doe,60.0,Female,Diabetes,None,2018-04-05,130/85,,,123-456-7890
+John Doe,60.0,Female,Diabetes,None,2018-04-05,130/85,,,
 Jane Smith,70.0,Other,,Albuterol,2020-01-15,140/90,,,
-Sarah Johnson,60.0,Female,Asthma,None,2020-01-15,140/90,200.0,,098-765-4321
-James Taylor,,Male,,Metformin,2019-03-25,140/90,200.0,,123-456-7890
-Laura Martinez,25.0,Other,,None,2018-04-05,130/85,160.0,,098-765-4321
+Sarah Johnson,60.0,Female,Asthma,None,2020-01-15,140/90,200.0,,
+James Taylor,,Male,,Metformin,2019-03-25,140/90,200.0,,
+Laura Martinez,25.0,Other,,None,2018-04-05,130/85,160.0,,
 Michael Wilson,,Other,Diabetes,Lisinopril,2020-01-15,110/70,180.0,,
-John Doe,25.0,Male,Diabetes,None,2018-04-05,130/85,200.0,,098-765-4321
+John Doe,25.0,Male,Diabetes,None,2018-04-05,130/85,200.0,,
 David Lee,40.0,Other,,Albuterol,2019-12-01,120/80,,,
 Michael Wilson,70.0,Other,Hypertension,Lisinopril,2020-02-20,120/80,,,
 Sarah Johnson,25.0,Male,,Metformin,2020-02-20,140/90,220.0,,
-David Lee,,Other,,Metformin,2020-02-20,,200.0,,098-765-4321
-Robert Brown,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,140/90,160.0,,123-456-7890
+David Lee,,Other,,Metformin,2020-02-20,,200.0,,
+Robert Brown,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,140/90,160.0,,
 Mary Clark,25.0,Male,Heart Disease,Lisinopril,2018-04-05,,180.0,,
 Robert Brown,70.0,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,160.0,,
-Michael Wilson,25.0,Female,Hypertension,Lisinopril,2020-02-20,120/80,,,123-456-7890
-Sarah Johnson,35.0,Other,Hypertension,Lisinopril,2019-03-25,,160.0,,123-456-7890
+Michael Wilson,25.0,Female,Hypertension,Lisinopril,2020-02-20,120/80,,,
+Sarah Johnson,35.0,Other,Hypertension,Lisinopril,2019-03-25,,160.0,,
 James Taylor,60.0,Other,,Albuterol,2020-02-20,130/85,,,
-Michael Wilson,70.0,Male,Heart Disease,Atorvastatin,2019-03-25,120/80,,,098-765-4321
+Michael Wilson,70.0,Male,Heart Disease,Atorvastatin,2019-03-25,120/80,,,
 John Doe,70.0,Other,Hypertension,Albuterol,2019-03-25,,,,
-Emily Davis,40.0,Male,Diabetes,Lisinopril,2019-12-01,140/90,,,098-765-4321
+Emily Davis,40.0,Male,Diabetes,Lisinopril,2019-12-01,140/90,,,
 Michael Wilson,,Male,,Metformin,2019-03-25,140/90,,,
-Mary Clark,40.0,Other,Asthma,Lisinopril,2018-04-05,140/90,220.0,,123-456-7890
+Mary Clark,40.0,Other,Asthma,Lisinopril,2018-04-05,140/90,220.0,,
 Mary Clark,70.0,Male,,Albuterol,2019-03-25,130/85,160.0,,
-Michael Wilson,60.0,Female,Asthma,Atorvastatin,2020-02-20,140/90,220.0,,098-765-4321
+Michael Wilson,60.0,Female,Asthma,Atorvastatin,2020-02-20,140/90,220.0,,
 David Lee,25.0,Other,Heart Disease,Atorvastatin,2019-03-25,110/70,220.0,,
 Emily Davis,25.0,Female,Asthma,Albuterol,2020-01-15,120/80,200.0,,
-John Doe,60.0,Other,Heart Disease,Atorvastatin,2020-02-20,130/85,200.0,,123-456-7890
+John Doe,60.0,Other,Heart Disease,Atorvastatin,2020-02-20,130/85,200.0,,
 Michael Wilson,70.0,Male,Diabetes,None,2020-01-15,140/90,200.0,,
 David Lee,25.0,Other,Asthma,Metformin,2020-02-20,120/80,180.0,,
-Mary Clark,25.0,Female,,Metformin,2018-04-05,,200.0,,123-456-7890
+Mary Clark,25.0,Female,,Metformin,2018-04-05,,200.0,,
 Mary Clark,25.0,Male,Heart Disease,Metformin,2018-04-05,140/90,160.0,,
 Sarah Johnson,,Other,,Atorvastatin,2018-04-05,120/80,220.0,,
 Michael Wilson,,Other,Hypertension,Atorvastatin,2020-01-15,110/70,160.0,,
-Emily Davis,35.0,Other,Heart Disease,Lisinopril,2019-12-01,,200.0,,098-765-4321
+Emily Davis,35.0,Other,Heart Disease,Lisinopril,2019-12-01,,200.0,,
 Jane Smith,40.0,Female,Asthma,Lisinopril,2020-02-20,110/70,180.0,,
-Emily Davis,60.0,Female,Heart Disease,Metformin,2018-04-05,120/80,180.0,,098-765-4321
+Emily Davis,60.0,Female,Heart Disease,Metformin,2018-04-05,120/80,180.0,,
 Mary Clark,60.0,Other,,None,2020-02-20,110/70,220.0,,
-Mary Clark,60.0,Male,Diabetes,Lisinopril,2020-01-15,120/80,160.0,,098-765-4321
+Mary Clark,60.0,Male,Diabetes,Lisinopril,2020-01-15,120/80,160.0,,
 Robert Brown,35.0,Male,Heart Disease,Lisinopril,2019-12-01,120/80,,,
-Mary Clark,,Female,Asthma,Atorvastatin,2020-01-15,110/70,160.0,,098-765-4321
-John Doe,70.0,Male,Hypertension,None,2020-02-20,120/80,200.0,,098-765-4321
-Laura Martinez,70.0,Female,Diabetes,Metformin,2019-12-01,140/90,,,098-765-4321
-Michael Wilson,35.0,Other,Hypertension,Lisinopril,2019-12-01,120/80,180.0,,098-765-4321
-Emily Davis,70.0,Female,Heart Disease,None,2020-01-15,130/85,220.0,,123-456-7890
+Mary Clark,,Female,Asthma,Atorvastatin,2020-01-15,110/70,160.0,,
+John Doe,70.0,Male,Hypertension,None,2020-02-20,120/80,200.0,,
+Laura Martinez,70.0,Female,Diabetes,Metformin,2019-12-01,140/90,,,
+Michael Wilson,35.0,Other,Hypertension,Lisinopril,2019-12-01,120/80,180.0,,
+Emily Davis,70.0,Female,Heart Disease,None,2020-01-15,130/85,220.0,,
 Laura Martinez,60.0,Female,,None,2018-04-05,120/80,220.0,,
 David Lee,40.0,Other,,Metformin,2020-02-20,130/85,180.0,,
 Jane Smith,25.0,Male,Asthma,None,2019-03-25,120/80,200.0,,
-John Doe,,Female,,None,2019-03-25,120/80,180.0,,123-456-7890
-Emily Davis,,Female,Diabetes,None,2020-01-15,110/70,200.0,,123-456-7890
-Laura Martinez,35.0,Other,,Lisinopril,2020-02-20,140/90,,,123-456-7890
-Jane Smith,,Male,Asthma,Metformin,2020-02-20,140/90,180.0,,123-456-7890
-Robert Brown,60.0,Female,Heart Disease,None,2020-01-15,,200.0,,098-765-4321
+John Doe,,Female,,None,2019-03-25,120/80,180.0,,
+Emily Davis,,Female,Diabetes,None,2020-01-15,110/70,200.0,,
+Laura Martinez,35.0,Other,,Lisinopril,2020-02-20,140/90,,,
+Jane Smith,,Male,Asthma,Metformin,2020-02-20,140/90,180.0,,
+Robert Brown,60.0,Female,Heart Disease,None,2020-01-15,,200.0,,
 John Doe,70.0,Other,Heart Disease,None,2020-02-20,110/70,,,
 John Doe,60.0,Female,,Lisinopril,2018-04-05,110/70,180.0,,
 Robert Brown,35.0,Other,Hypertension,Metformin,2020-01-15,140/90,220.0,,
-Michael Wilson,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,180.0,,123-456-7890
+Michael Wilson,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,180.0,,
 Robert Brown,70.0,Male,,Lisinopril,2020-02-20,140/90,160.0,,
-John Doe,40.0,Male,Asthma,Metformin,2020-01-15,110/70,180.0,,123-456-7890
-John Doe,35.0,Male,,None,2020-02-20,120/80,160.0,,123-456-7890
-Laura Martinez,40.0,Female,Heart Disease,Metformin,2020-01-15,140/90,,,123-456-7890
-Mary Clark,25.0,Female,Asthma,Metformin,2020-02-20,140/90,180.0,,123-456-7890
-Jane Smith,40.0,Male,,Metformin,2018-04-05,130/85,,,123-456-7890
+John Doe,40.0,Male,Asthma,Metformin,2020-01-15,110/70,180.0,,
+John Doe,35.0,Male,,None,2020-02-20,120/80,160.0,,
+Laura Martinez,40.0,Female,Heart Disease,Metformin,2020-01-15,140/90,,,
+Mary Clark,25.0,Female,Asthma,Metformin,2020-02-20,140/90,180.0,,
+Jane Smith,40.0,Male,,Metformin,2018-04-05,130/85,,,
 Robert Brown,25.0,Male,Diabetes,Atorvastatin,2018-04-05,110/70,,,
 Jane Smith,25.0,Male,Asthma,Metformin,2020-02-20,110/70,200.0,,
-Robert Brown,40.0,Female,Diabetes,Atorvastatin,2020-01-15,140/90,,,123-456-7890
-David Lee,35.0,Male,Hypertension,None,2019-03-25,120/80,,,123-456-7890
-John Doe,70.0,Male,Asthma,Atorvastatin,2018-04-05,120/80,180.0,,123-456-7890
-Mary Clark,60.0,Male,Diabetes,None,2018-04-05,120/80,180.0,,123-456-7890
-Laura Martinez,60.0,Other,Heart Disease,None,2019-03-25,110/70,220.0,,098-765-4321
-Mary Clark,70.0,Male,Heart Disease,Atorvastatin,2020-02-20,130/85,200.0,,098-765-4321
+Robert Brown,40.0,Female,Diabetes,Atorvastatin,2020-01-15,140/90,,,
+David Lee,35.0,Male,Hypertension,None,2019-03-25,120/80,,,
+John Doe,70.0,Male,Asthma,Atorvastatin,2018-04-05,120/80,180.0,,
+Mary Clark,60.0,Male,Diabetes,None,2018-04-05,120/80,180.0,,
+Laura Martinez,60.0,Other,Heart Disease,None,2019-03-25,110/70,220.0,,
+Mary Clark,70.0,Male,Heart Disease,Atorvastatin,2020-02-20,130/85,200.0,,
 Mary Clark,25.0,Other,Hypertension,Lisinopril,2020-01-15,140/90,,,
-Mary Clark,25.0,Other,Asthma,Albuterol,2020-02-20,,200.0,,123-456-7890
+Mary Clark,25.0,Other,Asthma,Albuterol,2020-02-20,,200.0,,
 Jane Smith,35.0,Male,Asthma,Metformin,2019-12-01,130/85,160.0,,
 Robert Brown,,Other,Asthma,Albuterol,2018-04-05,,,,
 James Taylor,40.0,Male,Hypertension,Metformin,2019-12-01,130/85,200.0,,
 David Lee,25.0,Female,Asthma,Metformin,2018-04-05,120/80,220.0,,
-Emily Davis,60.0,Female,Heart Disease,None,2018-04-05,110/70,220.0,,098-765-4321
-Mary Clark,35.0,Female,Diabetes,Metformin,2019-12-01,,,,098-765-4321
-Michael Wilson,40.0,Female,Heart Disease,Metformin,2019-12-01,130/85,160.0,,123-456-7890
-Jane Smith,35.0,Other,Heart Disease,Atorvastatin,2020-02-20,110/70,220.0,,123-456-7890
+Emily Davis,60.0,Female,Heart Disease,None,2018-04-05,110/70,220.0,,
+Mary Clark,35.0,Female,Diabetes,Metformin,2019-12-01,,,,
+Michael Wilson,40.0,Female,Heart Disease,Metformin,2019-12-01,130/85,160.0,,
+Jane Smith,35.0,Other,Heart Disease,Atorvastatin,2020-02-20,110/70,220.0,,
 Laura Martinez,40.0,Male,Diabetes,Albuterol,2019-12-01,,220.0,,
 Emily Davis,40.0,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,160.0,,
 James Taylor,70.0,Male,Hypertension,Metformin,2020-02-20,130/85,200.0,,
-Michael Wilson,25.0,Female,Diabetes,None,2020-02-20,140/90,220.0,,123-456-7890
-James Taylor,35.0,Female,Heart Disease,Atorvastatin,2018-04-05,120/80,180.0,,123-456-7890
+Michael Wilson,25.0,Female,Diabetes,None,2020-02-20,140/90,220.0,,
+James Taylor,35.0,Female,Heart Disease,Atorvastatin,2018-04-05,120/80,180.0,,
 Emily Davis,35.0,Male,,Atorvastatin,2018-04-05,140/90,220.0,,
 Mary Clark,70.0,Female,Heart Disease,Lisinopril,2019-12-01,140/90,200.0,,
 Michael Wilson,60.0,Male,Hypertension,Metformin,2018-04-05,130/85,200.0,,
-James Taylor,60.0,Male,Asthma,None,2019-12-01,120/80,,,098-765-4321
+James Taylor,60.0,Male,Asthma,None,2019-12-01,120/80,,,
 Laura Martinez,25.0,Male,Heart Disease,Atorvastatin,2018-04-05,140/90,180.0,,
 Robert Brown,25.0,Male,Asthma,Atorvastatin,2020-01-15,110/70,200.0,,
-John Doe,,Male,,None,2020-01-15,,160.0,,123-456-7890
-Robert Brown,70.0,Male,Heart Disease,Metformin,2019-12-01,140/90,180.0,,098-765-4321
+John Doe,,Male,,None,2020-01-15,,160.0,,
+Robert Brown,70.0,Male,Heart Disease,Metformin,2019-12-01,140/90,180.0,,
 Emily Davis,60.0,Male,Diabetes,Lisinopril,2018-04-05,120/80,180.0,,
-Jane Smith,40.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,160.0,,123-456-7890
-John Doe,35.0,Male,,Lisinopril,2020-02-20,,220.0,,098-765-4321
+Jane Smith,40.0,Female,Asthma,Atorvastatin,2018-04-05,140/90,160.0,,
+John Doe,35.0,Male,,Lisinopril,2020-02-20,,220.0,,
 David Lee,25.0,Male,Diabetes,Albuterol,2019-03-25,120/80,160.0,,
-Laura Martinez,35.0,Female,Diabetes,Metformin,2019-12-01,130/85,160.0,,098-765-4321
-David Lee,35.0,Female,Diabetes,Albuterol,2019-03-25,120/80,220.0,,123-456-7890
+Laura Martinez,35.0,Female,Diabetes,Metformin,2019-12-01,130/85,160.0,,
+David Lee,35.0,Female,Diabetes,Albuterol,2019-03-25,120/80,220.0,,
 Michael Wilson,,Female,Diabetes,Albuterol,2019-03-25,130/85,220.0,,
 John Doe,60.0,Male,Heart Disease,Albuterol,2019-12-01,120/80,220.0,,
 David Lee,25.0,Other,Heart Disease,Metformin,2018-04-05,,220.0,,
-David Lee,35.0,Other,Heart Disease,Metformin,2019-12-01,,220.0,,098-765-4321
-James Taylor,25.0,Female,,None,2019-03-25,120/80,160.0,,123-456-7890
-Robert Brown,40.0,Other,,Lisinopril,2018-04-05,140/90,,,123-456-7890
+David Lee,35.0,Other,Heart Disease,Metformin,2019-12-01,,220.0,,
+James Taylor,25.0,Female,,None,2019-03-25,120/80,160.0,,
+Robert Brown,40.0,Other,,Lisinopril,2018-04-05,140/90,,,
 James Taylor,,Female,,Lisinopril,2020-01-15,,,,
-John Doe,40.0,Male,Hypertension,None,2019-12-01,130/85,200.0,,123-456-7890
-John Doe,25.0,Other,,None,2019-12-01,130/85,,,123-456-7890
+John Doe,40.0,Male,Hypertension,None,2019-12-01,130/85,200.0,,
+John Doe,25.0,Other,,None,2019-12-01,130/85,,,
 Emily Davis,25.0,Male,Heart Disease,Albuterol,2018-04-05,110/70,,,
 James Taylor,60.0,Other,Heart Disease,None,2020-01-15,130/85,160.0,,
 Sarah Johnson,35.0,Male,Hypertension,Atorvastatin,2020-01-15,110/70,220.0,,
 Robert Brown,35.0,Other,Hypertension,Lisinopril,2018-04-05,120/80,220.0,,
-John Doe,40.0,Male,,None,2020-02-20,120/80,160.0,,098-765-4321
+John Doe,40.0,Male,,None,2020-02-20,120/80,160.0,,
 Emily Davis,,Male,Asthma,Atorvastatin,2019-12-01,120/80,,,
-James Taylor,70.0,Other,Hypertension,Atorvastatin,2019-12-01,140/90,160.0,,098-765-4321
+James Taylor,70.0,Other,Hypertension,Atorvastatin,2019-12-01,140/90,160.0,,
 Robert Brown,35.0,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,
 James Taylor,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,220.0,,
-David Lee,40.0,Male,Diabetes,Albuterol,2019-03-25,130/85,180.0,,123-456-7890
+David Lee,40.0,Male,Diabetes,Albuterol,2019-03-25,130/85,180.0,,
 Emily Davis,40.0,Other,Heart Disease,Atorvastatin,2019-03-25,130/85,200.0,,
 Robert Brown,70.0,Other,Heart Disease,Albuterol,2020-01-15,120/80,200.0,,
 Mary Clark,60.0,Male,Hypertension,Albuterol,2019-12-01,,160.0,,
 Michael Wilson,,Male,Hypertension,Atorvastatin,2019-03-25,140/90,,,
 Michael Wilson,60.0,Other,Diabetes,Lisinopril,2020-01-15,140/90,220.0,,
 Robert Brown,,Other,Heart Disease,Atorvastatin,2018-04-05,120/80,180.0,,
-James Taylor,60.0,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,098-765-4321
+James Taylor,60.0,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,
 Emily Davis,60.0,Male,Asthma,Atorvastatin,2019-12-01,120/80,180.0,,
 Michael Wilson,25.0,Male,Diabetes,Lisinopril,2019-03-25,110/70,,,
 Emily Davis,40.0,Female,,Metformin,2018-04-05,130/85,,,
-Michael Wilson,60.0,Other,Diabetes,Metformin,2019-03-25,,180.0,,123-456-7890
+Michael Wilson,60.0,Other,Diabetes,Metformin,2019-03-25,,180.0,,
 David Lee,70.0,Female,,Albuterol,2019-12-01,130/85,220.0,,
 James Taylor,60.0,Other,,Albuterol,2020-01-15,130/85,,,
 David Lee,35.0,Other,,Lisinopril,2019-12-01,110/70,180.0,,
-Michael Wilson,40.0,Other,Asthma,None,2020-01-15,140/90,200.0,,123-456-7890
+Michael Wilson,40.0,Other,Asthma,None,2020-01-15,140/90,200.0,,
 Mary Clark,35.0,Other,Diabetes,Metformin,2020-02-20,,180.0,,
 Mary Clark,40.0,Other,Diabetes,Albuterol,2019-12-01,140/90,180.0,,
 David Lee,35.0,Other,Asthma,Metformin,2019-12-01,130/85,160.0,,
-Mary Clark,60.0,Other,Heart Disease,Lisinopril,2018-04-05,120/80,,,123-456-7890
+Mary Clark,60.0,Other,Heart Disease,Lisinopril,2018-04-05,120/80,,,
 Michael Wilson,60.0,Female,Hypertension,Lisinopril,2019-03-25,130/85,220.0,,
 Robert Brown,25.0,Male,Diabetes,None,2020-01-15,140/90,220.0,,
 David Lee,70.0,Male,Hypertension,None,2020-01-15,130/85,160.0,,
 Jane Smith,35.0,Female,Asthma,Lisinopril,2018-04-05,120/80,220.0,,
 James Taylor,,Female,Heart Disease,Albuterol,2018-04-05,110/70,180.0,,
-Mary Clark,25.0,Female,Heart Disease,Metformin,2019-03-25,140/90,160.0,,123-456-7890
+Mary Clark,25.0,Female,Heart Disease,Metformin,2019-03-25,140/90,160.0,,
 Mary Clark,35.0,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,200.0,,
 John Doe,35.0,Other,Asthma,None,2019-12-01,140/90,,,
 Sarah Johnson,25.0,Male,,Atorvastatin,2020-02-20,110/70,,,
-David Lee,60.0,Other,,Albuterol,2019-03-25,130/85,,,098-765-4321
-Laura Martinez,35.0,Male,Hypertension,None,2018-04-05,130/85,180.0,,123-456-7890
+David Lee,60.0,Other,,Albuterol,2019-03-25,130/85,,,
+Laura Martinez,35.0,Male,Hypertension,None,2018-04-05,130/85,180.0,,
 Mary Clark,60.0,Male,,Atorvastatin,2019-03-25,140/90,200.0,,
 James Taylor,25.0,Female,,Albuterol,2020-01-15,140/90,160.0,,
-Jane Smith,60.0,Other,Heart Disease,Metformin,2020-02-20,120/80,160.0,,098-765-4321
-Mary Clark,40.0,Female,Heart Disease,Albuterol,2019-12-01,110/70,,,123-456-7890
+Jane Smith,60.0,Other,Heart Disease,Metformin,2020-02-20,120/80,160.0,,
+Mary Clark,40.0,Female,Heart Disease,Albuterol,2019-12-01,110/70,,,
 Jane Smith,,Other,Hypertension,None,2020-01-15,120/80,200.0,,
-Michael Wilson,35.0,Male,Diabetes,Lisinopril,2020-01-15,130/85,200.0,,098-765-4321
-Michael Wilson,70.0,Female,Hypertension,Metformin,2020-02-20,140/90,200.0,,098-765-4321
+Michael Wilson,35.0,Male,Diabetes,Lisinopril,2020-01-15,130/85,200.0,,
+Michael Wilson,70.0,Female,Hypertension,Metformin,2020-02-20,140/90,200.0,,
 Sarah Johnson,,Female,Hypertension,Atorvastatin,2019-12-01,130/85,220.0,,
-Robert Brown,60.0,Male,Asthma,None,2018-04-05,130/85,220.0,,123-456-7890
+Robert Brown,60.0,Male,Asthma,None,2018-04-05,130/85,220.0,,
 Laura Martinez,35.0,Male,Asthma,Lisinopril,2019-12-01,,,,
 John Doe,60.0,Male,Hypertension,Albuterol,2019-03-25,,200.0,,
 Sarah Johnson,40.0,Female,Hypertension,Lisinopril,2020-01-15,130/85,200.0,,
 Emily Davis,25.0,Other,Hypertension,None,2019-03-25,140/90,160.0,,
-John Doe,35.0,Female,,None,2018-04-05,130/85,160.0,,098-765-4321
-David Lee,40.0,Other,Asthma,Lisinopril,2019-03-25,,,,123-456-7890
+John Doe,35.0,Female,,None,2018-04-05,130/85,160.0,,
+David Lee,40.0,Other,Asthma,Lisinopril,2019-03-25,,,,
 James Taylor,40.0,Female,Hypertension,Albuterol,2019-12-01,140/90,200.0,,
 Emily Davis,35.0,Female,Heart Disease,Lisinopril,2019-03-25,130/85,,,
-Emily Davis,60.0,Male,Heart Disease,None,2018-04-05,110/70,160.0,,123-456-7890
+Emily Davis,60.0,Male,Heart Disease,None,2018-04-05,110/70,160.0,,
 Sarah Johnson,70.0,Other,,None,2018-04-05,110/70,160.0,,
 Robert Brown,40.0,Female,,Atorvastatin,2018-04-05,130/85,220.0,,
 Sarah Johnson,,Female,Diabetes,Atorvastatin,2019-12-01,140/90,,,
 David Lee,40.0,Male,Diabetes,Metformin,2018-04-05,130/85,,,
-Mary Clark,70.0,Male,Diabetes,None,2020-01-15,130/85,200.0,,098-765-4321
-Mary Clark,60.0,Other,,Atorvastatin,2018-04-05,,200.0,,098-765-4321
+Mary Clark,70.0,Male,Diabetes,None,2020-01-15,130/85,200.0,,
+Mary Clark,60.0,Other,,Atorvastatin,2018-04-05,,200.0,,
 Robert Brown,60.0,Female,,Lisinopril,2019-03-25,110/70,220.0,,
 David Lee,,Other,,Albuterol,2019-03-25,,180.0,,
-Robert Brown,40.0,Female,Heart Disease,Lisinopril,2019-03-25,,180.0,,098-765-4321
+Robert Brown,40.0,Female,Heart Disease,Lisinopril,2019-03-25,,180.0,,
 Jane Smith,60.0,Other,,Albuterol,2019-12-01,130/85,180.0,,
-Mary Clark,70.0,Male,Heart Disease,Atorvastatin,2019-03-25,,,,123-456-7890
-Emily Davis,35.0,Female,Diabetes,Metformin,2019-12-01,110/70,,,123-456-7890
+Mary Clark,70.0,Male,Heart Disease,Atorvastatin,2019-03-25,,,,
+Emily Davis,35.0,Female,Diabetes,Metformin,2019-12-01,110/70,,,
 Laura Martinez,25.0,Other,Diabetes,Lisinopril,2019-12-01,,160.0,,
 James Taylor,25.0,Male,Diabetes,Lisinopril,2018-04-05,110/70,,,
 David Lee,25.0,Male,Hypertension,Lisinopril,2020-01-15,,,,
 John Doe,40.0,Other,Hypertension,Albuterol,2018-04-05,110/70,,,
-Robert Brown,,Female,Asthma,Atorvastatin,2018-04-05,,220.0,,123-456-7890
+Robert Brown,,Female,Asthma,Atorvastatin,2018-04-05,,220.0,,
 James Taylor,60.0,Female,Asthma,Lisinopril,2019-12-01,,,,
 John Doe,35.0,Male,Asthma,Lisinopril,2019-12-01,140/90,200.0,,
-James Taylor,70.0,Female,Hypertension,Metformin,2019-03-25,110/70,200.0,,098-765-4321
+James Taylor,70.0,Female,Hypertension,Metformin,2019-03-25,110/70,200.0,,
 Laura Martinez,35.0,Female,Hypertension,Metformin,2019-03-25,110/70,160.0,,
-John Doe,70.0,Female,Asthma,Atorvastatin,2018-04-05,110/70,220.0,,098-765-4321
-Sarah Johnson,40.0,Male,Asthma,Atorvastatin,2020-02-20,120/80,200.0,,098-765-4321
-Michael Wilson,25.0,Other,,None,2020-02-20,,220.0,,098-765-4321
+John Doe,70.0,Female,Asthma,Atorvastatin,2018-04-05,110/70,220.0,,
+Sarah Johnson,40.0,Male,Asthma,Atorvastatin,2020-02-20,120/80,200.0,,
+Michael Wilson,25.0,Other,,None,2020-02-20,,220.0,,
 Sarah Johnson,40.0,Female,Asthma,Metformin,2019-03-25,110/70,220.0,,
-Mary Clark,,Male,,None,2020-02-20,120/80,160.0,,123-456-7890
+Mary Clark,,Male,,None,2020-02-20,120/80,160.0,,
 Michael Wilson,,Male,Heart Disease,Albuterol,2019-03-25,140/90,220.0,,
-Sarah Johnson,70.0,Other,Hypertension,None,2019-12-01,110/70,,,123-456-7890
+Sarah Johnson,70.0,Other,Hypertension,None,2019-12-01,110/70,,,
 Michael Wilson,60.0,Female,Asthma,Lisinopril,2018-04-05,110/70,220.0,,
 Michael Wilson,60.0,Female,Hypertension,None,2020-01-15,120/80,160.0,,
 Emily Davis,70.0,Other,Hypertension,Atorvastatin,2018-04-05,,160.0,,
 Robert Brown,,Other,Hypertension,Albuterol,2019-03-25,140/90,160.0,,
 Robert Brown,,Male,Heart Disease,Lisinopril,2019-03-25,110/70,200.0,,
-Emily Davis,,Male,Diabetes,None,2018-04-05,,,,123-456-7890
+Emily Davis,,Male,Diabetes,None,2018-04-05,,,,
 James Taylor,40.0,Other,Asthma,Albuterol,2019-03-25,140/90,200.0,,
-Jane Smith,,Female,Diabetes,Albuterol,2020-02-20,130/85,180.0,,098-765-4321
+Jane Smith,,Female,Diabetes,Albuterol,2020-02-20,130/85,180.0,,
 James Taylor,35.0,Male,Diabetes,Lisinopril,2020-02-20,130/85,,,
-John Doe,25.0,Male,Diabetes,None,2019-03-25,140/90,220.0,,123-456-7890
-John Doe,,Female,Hypertension,Albuterol,2019-03-25,120/80,160.0,,123-456-7890
-Michael Wilson,70.0,Male,,Albuterol,2020-02-20,140/90,180.0,,098-765-4321
-Sarah Johnson,25.0,Female,Hypertension,Metformin,2019-03-25,140/90,,,123-456-7890
+John Doe,25.0,Male,Diabetes,None,2019-03-25,140/90,220.0,,
+John Doe,,Female,Hypertension,Albuterol,2019-03-25,120/80,160.0,,
+Michael Wilson,70.0,Male,,Albuterol,2020-02-20,140/90,180.0,,
+Sarah Johnson,25.0,Female,Hypertension,Metformin,2019-03-25,140/90,,,
 Sarah Johnson,40.0,Female,Hypertension,Albuterol,2019-03-25,120/80,200.0,,
 Robert Brown,70.0,Female,Diabetes,Metformin,2018-04-05,120/80,160.0,,
 David Lee,25.0,Other,Hypertension,None,2020-01-15,,200.0,,
@@ -608,121 +608,121 @@ James Taylor,70.0,Other,Diabetes,None,2020-02-20,,,,
 Mary Clark,40.0,Other,,None,2018-04-05,120/80,,,
 Laura Martinez,35.0,Female,Asthma,Atorvastatin,2020-01-15,130/85,180.0,,
 Sarah Johnson,40.0,Female,Diabetes,None,2019-03-25,130/85,220.0,,
-Laura Martinez,40.0,Other,,Albuterol,2019-03-25,140/90,200.0,,098-765-4321
-Michael Wilson,70.0,Male,Asthma,Lisinopril,2018-04-05,110/70,180.0,,123-456-7890
-Laura Martinez,60.0,Female,Heart Disease,Metformin,2019-03-25,140/90,160.0,,123-456-7890
-Mary Clark,,Male,Diabetes,Atorvastatin,2019-12-01,140/90,220.0,,098-765-4321
+Laura Martinez,40.0,Other,,Albuterol,2019-03-25,140/90,200.0,,
+Michael Wilson,70.0,Male,Asthma,Lisinopril,2018-04-05,110/70,180.0,,
+Laura Martinez,60.0,Female,Heart Disease,Metformin,2019-03-25,140/90,160.0,,
+Mary Clark,,Male,Diabetes,Atorvastatin,2019-12-01,140/90,220.0,,
 Emily Davis,,Male,Diabetes,None,2018-04-05,110/70,180.0,,
 Mary Clark,35.0,Female,Heart Disease,None,2020-01-15,120/80,200.0,,
 Laura Martinez,35.0,Female,Heart Disease,Lisinopril,2018-04-05,130/85,,,
-Mary Clark,,Male,Diabetes,Lisinopril,2020-02-20,140/90,160.0,,123-456-7890
+Mary Clark,,Male,Diabetes,Lisinopril,2020-02-20,140/90,160.0,,
 Jane Smith,60.0,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,200.0,,
 Michael Wilson,,Other,Hypertension,Metformin,2019-03-25,,220.0,,
 James Taylor,60.0,Other,Asthma,None,2019-03-25,140/90,220.0,,
 Emily Davis,35.0,Female,Asthma,Atorvastatin,2019-12-01,130/85,,,
-Sarah Johnson,25.0,Other,Asthma,Albuterol,2019-12-01,120/80,,,098-765-4321
+Sarah Johnson,25.0,Other,Asthma,Albuterol,2019-12-01,120/80,,,
 John Doe,70.0,Other,Hypertension,Albuterol,2019-12-01,140/90,160.0,,
 James Taylor,35.0,Other,Heart Disease,Atorvastatin,2020-01-15,140/90,160.0,,
 John Doe,35.0,Other,,None,2019-12-01,110/70,,,
 Michael Wilson,40.0,Male,Heart Disease,Atorvastatin,2020-01-15,,,,
-Emily Davis,40.0,Female,Diabetes,None,2019-12-01,,220.0,,123-456-7890
+Emily Davis,40.0,Female,Diabetes,None,2019-12-01,,220.0,,
 Robert Brown,40.0,Other,Asthma,Lisinopril,2020-01-15,120/80,,,
-Sarah Johnson,70.0,Male,Heart Disease,Atorvastatin,2018-04-05,130/85,180.0,,098-765-4321
+Sarah Johnson,70.0,Male,Heart Disease,Atorvastatin,2018-04-05,130/85,180.0,,
 Jane Smith,40.0,Male,,None,2018-04-05,120/80,200.0,,
 Robert Brown,60.0,Male,Diabetes,Atorvastatin,2019-03-25,140/90,,,
-Michael Wilson,,Other,Hypertension,Atorvastatin,2020-01-15,140/90,160.0,,098-765-4321
+Michael Wilson,,Other,Hypertension,Atorvastatin,2020-01-15,140/90,160.0,,
 James Taylor,25.0,Other,Hypertension,None,2020-02-20,,180.0,,
 Jane Smith,35.0,Female,,None,2019-03-25,130/85,160.0,,
 Mary Clark,60.0,Other,Diabetes,Metformin,2018-04-05,110/70,180.0,,
 Laura Martinez,25.0,Other,Asthma,Atorvastatin,2020-01-15,130/85,,,
 Jane Smith,60.0,Male,Heart Disease,Albuterol,2019-12-01,140/90,200.0,,
 Michael Wilson,60.0,Female,Diabetes,Atorvastatin,2020-02-20,110/70,160.0,,
-David Lee,35.0,Other,Hypertension,Atorvastatin,2018-04-05,130/85,180.0,,123-456-7890
+David Lee,35.0,Other,Hypertension,Atorvastatin,2018-04-05,130/85,180.0,,
 Laura Martinez,,Other,,None,2019-03-25,130/85,220.0,,
 John Doe,40.0,Male,,Atorvastatin,2020-01-15,110/70,,,
-Sarah Johnson,70.0,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,200.0,,098-765-4321
-John Doe,,Other,,Albuterol,2020-01-15,130/85,,,098-765-4321
-Jane Smith,70.0,Female,,None,2019-12-01,110/70,220.0,,098-765-4321
-John Doe,35.0,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,123-456-7890
+Sarah Johnson,70.0,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,200.0,,
+John Doe,,Other,,Albuterol,2020-01-15,130/85,,,
+Jane Smith,70.0,Female,,None,2019-12-01,110/70,220.0,,
+John Doe,35.0,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200.0,,
 Michael Wilson,35.0,Male,Asthma,Lisinopril,2020-01-15,110/70,220.0,,
 Mary Clark,35.0,Male,Heart Disease,Metformin,2018-04-05,110/70,,,
-James Taylor,25.0,Other,Diabetes,Albuterol,2019-03-25,130/85,180.0,,098-765-4321
+James Taylor,25.0,Other,Diabetes,Albuterol,2019-03-25,130/85,180.0,,
 Sarah Johnson,70.0,Male,Asthma,Atorvastatin,2018-04-05,140/90,,,
 John Doe,,Other,Diabetes,Lisinopril,2020-01-15,130/85,,,
-John Doe,,Female,Diabetes,Atorvastatin,2019-03-25,120/80,,,123-456-7890
+John Doe,,Female,Diabetes,Atorvastatin,2019-03-25,120/80,,,
 Jane Smith,60.0,Female,,Atorvastatin,2018-04-05,120/80,160.0,,
 James Taylor,60.0,Other,Asthma,None,2019-12-01,140/90,220.0,,
 Robert Brown,60.0,Male,Heart Disease,None,2019-12-01,110/70,220.0,,
 John Doe,35.0,Female,Heart Disease,None,2020-01-15,130/85,220.0,,
 Michael Wilson,,Male,Asthma,Lisinopril,2019-03-25,130/85,160.0,,
-David Lee,70.0,Female,,Atorvastatin,2020-02-20,140/90,180.0,,123-456-7890
-Sarah Johnson,35.0,Other,Hypertension,Metformin,2019-03-25,140/90,,,123-456-7890
+David Lee,70.0,Female,,Atorvastatin,2020-02-20,140/90,180.0,,
+Sarah Johnson,35.0,Other,Hypertension,Metformin,2019-03-25,140/90,,,
 John Doe,25.0,Other,Diabetes,Albuterol,2019-12-01,120/80,180.0,,
 Michael Wilson,60.0,Other,,None,2018-04-05,,160.0,,
 Michael Wilson,35.0,Female,Asthma,None,2020-02-20,140/90,220.0,,
-Sarah Johnson,35.0,Male,Diabetes,Atorvastatin,2020-01-15,,,,098-765-4321
-Robert Brown,25.0,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,200.0,,098-765-4321
+Sarah Johnson,35.0,Male,Diabetes,Atorvastatin,2020-01-15,,,,
+Robert Brown,25.0,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,200.0,,
 Michael Wilson,40.0,Male,Hypertension,Lisinopril,2020-01-15,110/70,200.0,,
-David Lee,,Female,Heart Disease,Lisinopril,2020-02-20,110/70,180.0,,123-456-7890
-Michael Wilson,70.0,Female,Asthma,None,2020-01-15,120/80,220.0,,098-765-4321
+David Lee,,Female,Heart Disease,Lisinopril,2020-02-20,110/70,180.0,,
+Michael Wilson,70.0,Female,Asthma,None,2020-01-15,120/80,220.0,,
 Michael Wilson,40.0,Female,Diabetes,Atorvastatin,2020-01-15,120/80,200.0,,
-Michael Wilson,60.0,Female,Asthma,Metformin,2020-02-20,,180.0,,123-456-7890
+Michael Wilson,60.0,Female,Asthma,Metformin,2020-02-20,,180.0,,
 Mary Clark,35.0,Female,Diabetes,Albuterol,2020-02-20,140/90,160.0,,
 Mary Clark,25.0,Male,,Atorvastatin,2020-01-15,130/85,180.0,,
-Robert Brown,25.0,Female,Hypertension,Atorvastatin,2019-12-01,120/80,180.0,,123-456-7890
+Robert Brown,25.0,Female,Hypertension,Atorvastatin,2019-12-01,120/80,180.0,,
 John Doe,,Female,,Lisinopril,2020-02-20,130/85,180.0,,
 Michael Wilson,40.0,Male,,Albuterol,2019-03-25,130/85,,,
 James Taylor,,Female,Asthma,None,2018-04-05,140/90,180.0,,
 John Doe,35.0,Male,Hypertension,Atorvastatin,2020-01-15,,180.0,,
 Robert Brown,,Male,Diabetes,None,2020-01-15,140/90,,,
-Emily Davis,70.0,Other,Diabetes,Atorvastatin,2018-04-05,120/80,,,098-765-4321
-John Doe,25.0,Other,Heart Disease,None,2019-12-01,130/85,160.0,,123-456-7890
-John Doe,25.0,Other,Diabetes,Albuterol,2018-04-05,140/90,220.0,,098-765-4321
+Emily Davis,70.0,Other,Diabetes,Atorvastatin,2018-04-05,120/80,,,
+John Doe,25.0,Other,Heart Disease,None,2019-12-01,130/85,160.0,,
+John Doe,25.0,Other,Diabetes,Albuterol,2018-04-05,140/90,220.0,,
 Laura Martinez,60.0,Other,Asthma,Lisinopril,2020-02-20,140/90,200.0,,
 Jane Smith,60.0,Female,,Albuterol,2018-04-05,140/90,200.0,,
-Laura Martinez,35.0,Other,,Metformin,2020-01-15,120/80,180.0,,123-456-7890
+Laura Martinez,35.0,Other,,Metformin,2020-01-15,120/80,180.0,,
 David Lee,70.0,Male,,Lisinopril,2018-04-05,,160.0,,
 Mary Clark,40.0,Female,Hypertension,Albuterol,2019-03-25,140/90,180.0,,
 Mary Clark,,Other,Diabetes,Metformin,2020-02-20,120/80,200.0,,
-Jane Smith,35.0,Male,Asthma,Atorvastatin,2018-04-05,130/85,,,123-456-7890
+Jane Smith,35.0,Male,Asthma,Atorvastatin,2018-04-05,130/85,,,
 Sarah Johnson,60.0,Female,Hypertension,Atorvastatin,2020-01-15,110/70,220.0,,
 Sarah Johnson,,Female,Heart Disease,None,2020-02-20,120/80,160.0,,
 Robert Brown,60.0,Other,Asthma,Lisinopril,2020-01-15,110/70,,,
-Jane Smith,,Female,Asthma,Atorvastatin,2019-12-01,140/90,220.0,,123-456-7890
-John Doe,40.0,Male,Asthma,Lisinopril,2019-03-25,140/90,160.0,,123-456-7890
-Sarah Johnson,35.0,Female,,Atorvastatin,2019-12-01,120/80,160.0,,123-456-7890
+Jane Smith,,Female,Asthma,Atorvastatin,2019-12-01,140/90,220.0,,
+John Doe,40.0,Male,Asthma,Lisinopril,2019-03-25,140/90,160.0,,
+Sarah Johnson,35.0,Female,,Atorvastatin,2019-12-01,120/80,160.0,,
 Michael Wilson,,Male,Asthma,None,2019-03-25,110/70,200.0,,
 James Taylor,70.0,Female,Diabetes,Albuterol,2018-04-05,140/90,,,
-John Doe,25.0,Other,Asthma,None,2020-02-20,130/85,160.0,,123-456-7890
+John Doe,25.0,Other,Asthma,None,2020-02-20,130/85,160.0,,
 David Lee,70.0,Male,,Metformin,2018-04-05,,160.0,,
-Michael Wilson,70.0,Female,Asthma,Atorvastatin,2019-03-25,,220.0,,123-456-7890
+Michael Wilson,70.0,Female,Asthma,Atorvastatin,2019-03-25,,220.0,,
 Michael Wilson,25.0,Female,Heart Disease,Metformin,2019-03-25,140/90,200.0,,
 Jane Smith,70.0,Female,Heart Disease,Metformin,2019-03-25,110/70,180.0,,
-Robert Brown,,Male,,Lisinopril,2020-01-15,140/90,200.0,,123-456-7890
-David Lee,,Male,Diabetes,Atorvastatin,2020-02-20,110/70,180.0,,123-456-7890
+Robert Brown,,Male,,Lisinopril,2020-01-15,140/90,200.0,,
+David Lee,,Male,Diabetes,Atorvastatin,2020-02-20,110/70,180.0,,
 Sarah Johnson,,Male,Diabetes,Metformin,2018-04-05,130/85,,,
 Jane Smith,25.0,Other,Hypertension,Albuterol,2018-04-05,110/70,,,
-Sarah Johnson,70.0,Other,,Metformin,2019-12-01,140/90,160.0,,123-456-7890
-Jane Smith,25.0,Male,Asthma,Albuterol,2019-03-25,130/85,,,123-456-7890
+Sarah Johnson,70.0,Other,,Metformin,2019-12-01,140/90,160.0,,
+Jane Smith,25.0,Male,Asthma,Albuterol,2019-03-25,130/85,,,
 Jane Smith,,Female,,Lisinopril,2019-03-25,120/80,160.0,,
 Jane Smith,70.0,Other,Hypertension,Metformin,2019-03-25,,200.0,,
-Robert Brown,70.0,Male,,None,2018-04-05,140/90,,,098-765-4321
-Jane Smith,60.0,Female,,Lisinopril,2019-12-01,140/90,200.0,,098-765-4321
-Emily Davis,60.0,Other,Hypertension,Albuterol,2020-01-15,140/90,200.0,,123-456-7890
+Robert Brown,70.0,Male,,None,2018-04-05,140/90,,,
+Jane Smith,60.0,Female,,Lisinopril,2019-12-01,140/90,200.0,,
+Emily Davis,60.0,Other,Hypertension,Albuterol,2020-01-15,140/90,200.0,,
 James Taylor,40.0,Female,Diabetes,Lisinopril,2020-02-20,130/85,,,
 Sarah Johnson,35.0,Female,Asthma,Metformin,2020-01-15,120/80,200.0,,
 John Doe,60.0,Female,Hypertension,Atorvastatin,2018-04-05,110/70,,,
-Laura Martinez,25.0,Female,Heart Disease,Atorvastatin,2019-03-25,120/80,,,098-765-4321
+Laura Martinez,25.0,Female,Heart Disease,Atorvastatin,2019-03-25,120/80,,,
 David Lee,60.0,Other,Diabetes,Albuterol,2020-02-20,130/85,,,
-Mary Clark,40.0,Other,Heart Disease,Albuterol,2018-04-05,140/90,180.0,,098-765-4321
-Robert Brown,70.0,Other,Diabetes,Atorvastatin,2018-04-05,,200.0,,123-456-7890
+Mary Clark,40.0,Other,Heart Disease,Albuterol,2018-04-05,140/90,180.0,,
+Robert Brown,70.0,Other,Diabetes,Atorvastatin,2018-04-05,,200.0,,
 John Doe,40.0,Male,Asthma,Albuterol,2018-04-05,140/90,220.0,,
 Michael Wilson,70.0,Other,Asthma,Lisinopril,2020-02-20,110/70,,,
 Emily Davis,70.0,Female,,None,2020-02-20,,200.0,,
 Mary Clark,35.0,Other,Heart Disease,None,2019-12-01,140/90,160.0,,
-Laura Martinez,60.0,Female,Diabetes,Lisinopril,2019-12-01,,,,123-456-7890
-John Doe,25.0,Male,Asthma,None,2020-01-15,120/80,,,098-765-4321
-Mary Clark,25.0,Female,Hypertension,Metformin,2020-02-20,130/85,220.0,,123-456-7890
+Laura Martinez,60.0,Female,Diabetes,Lisinopril,2019-12-01,,,,
+John Doe,25.0,Male,Asthma,None,2020-01-15,120/80,,,
+Mary Clark,25.0,Female,Hypertension,Metformin,2020-02-20,130/85,220.0,,
 John Doe,,Female,Asthma,Lisinopril,2020-02-20,140/90,180.0,,
 Emily Davis,70.0,Female,Hypertension,Albuterol,2020-02-20,110/70,180.0,,
 Laura Martinez,25.0,Male,Diabetes,Lisinopril,2019-12-01,120/80,,,
@@ -730,108 +730,108 @@ Michael Wilson,35.0,Other,Asthma,Atorvastatin,2018-04-05,140/90,200.0,,
 Jane Smith,70.0,Other,Asthma,Albuterol,2019-03-25,120/80,160.0,,
 Sarah Johnson,35.0,Male,Diabetes,Atorvastatin,2019-12-01,110/70,160.0,,
 Michael Wilson,25.0,Female,Asthma,Albuterol,2020-02-20,140/90,200.0,,
-Jane Smith,25.0,Other,Hypertension,None,2019-12-01,110/70,,,098-765-4321
+Jane Smith,25.0,Other,Hypertension,None,2019-12-01,110/70,,,
 Robert Brown,,Male,Asthma,Lisinopril,2020-01-15,,160.0,,
-James Taylor,25.0,Other,Heart Disease,Metformin,2020-02-20,110/70,180.0,,123-456-7890
+James Taylor,25.0,Other,Heart Disease,Metformin,2020-02-20,110/70,180.0,,
 David Lee,70.0,Male,,Albuterol,2020-01-15,,200.0,,
-David Lee,70.0,Female,Hypertension,Albuterol,2020-02-20,140/90,220.0,,123-456-7890
+David Lee,70.0,Female,Hypertension,Albuterol,2020-02-20,140/90,220.0,,
 Sarah Johnson,70.0,Other,Heart Disease,Atorvastatin,2019-12-01,,,,
 Laura Martinez,,Male,Diabetes,None,2018-04-05,140/90,200.0,,
 Emily Davis,,Other,Hypertension,Atorvastatin,2019-03-25,140/90,160.0,,
 Laura Martinez,25.0,Other,,Atorvastatin,2020-01-15,130/85,,,
-Emily Davis,40.0,Other,,None,2019-12-01,140/90,180.0,,098-765-4321
+Emily Davis,40.0,Other,,None,2019-12-01,140/90,180.0,,
 Laura Martinez,40.0,Other,Diabetes,Metformin,2018-04-05,,,,
-James Taylor,,Male,Diabetes,Atorvastatin,2019-12-01,130/85,,,123-456-7890
-Robert Brown,25.0,Female,Hypertension,Atorvastatin,2020-01-15,130/85,180.0,,123-456-7890
+James Taylor,,Male,Diabetes,Atorvastatin,2019-12-01,130/85,,,
+Robert Brown,25.0,Female,Hypertension,Atorvastatin,2020-01-15,130/85,180.0,,
 Robert Brown,40.0,Male,Asthma,Albuterol,2019-03-25,140/90,180.0,,
-Jane Smith,25.0,Male,Diabetes,None,2019-12-01,110/70,,,098-765-4321
-Mary Clark,25.0,Male,Asthma,Lisinopril,2020-02-20,110/70,180.0,,098-765-4321
-Robert Brown,25.0,Female,Heart Disease,Metformin,2018-04-05,130/85,200.0,,098-765-4321
-Robert Brown,60.0,Other,,Metformin,2019-12-01,140/90,180.0,,123-456-7890
+Jane Smith,25.0,Male,Diabetes,None,2019-12-01,110/70,,,
+Mary Clark,25.0,Male,Asthma,Lisinopril,2020-02-20,110/70,180.0,,
+Robert Brown,25.0,Female,Heart Disease,Metformin,2018-04-05,130/85,200.0,,
+Robert Brown,60.0,Other,,Metformin,2019-12-01,140/90,180.0,,
 Michael Wilson,70.0,Other,Asthma,None,2018-04-05,110/70,180.0,,
-Michael Wilson,25.0,Other,,Albuterol,2020-02-20,140/90,,,098-765-4321
-Jane Smith,60.0,Female,Asthma,Albuterol,2019-03-25,140/90,200.0,,123-456-7890
-Mary Clark,,Other,Heart Disease,None,2019-03-25,130/85,220.0,,123-456-7890
+Michael Wilson,25.0,Other,,Albuterol,2020-02-20,140/90,,,
+Jane Smith,60.0,Female,Asthma,Albuterol,2019-03-25,140/90,200.0,,
+Mary Clark,,Other,Heart Disease,None,2019-03-25,130/85,220.0,,
 Sarah Johnson,40.0,Female,Diabetes,Albuterol,2020-02-20,130/85,220.0,,
 Michael Wilson,70.0,Other,Heart Disease,Metformin,2018-04-05,120/80,160.0,,
 Sarah Johnson,40.0,Other,Diabetes,Metformin,2019-12-01,110/70,180.0,,
-John Doe,70.0,Male,Diabetes,Lisinopril,2020-02-20,110/70,180.0,,098-765-4321
-Michael Wilson,40.0,Female,,None,2020-01-15,110/70,200.0,,098-765-4321
+John Doe,70.0,Male,Diabetes,Lisinopril,2020-02-20,110/70,180.0,,
+Michael Wilson,40.0,Female,,None,2020-01-15,110/70,200.0,,
 James Taylor,70.0,Male,Heart Disease,Atorvastatin,2018-04-05,,220.0,,
-Mary Clark,40.0,Male,Asthma,Atorvastatin,2019-03-25,140/90,160.0,,098-765-4321
+Mary Clark,40.0,Male,Asthma,Atorvastatin,2019-03-25,140/90,160.0,,
 Jane Smith,40.0,Male,Heart Disease,Lisinopril,2020-02-20,130/85,200.0,,
-John Doe,40.0,Female,,Lisinopril,2019-03-25,110/70,180.0,,123-456-7890
-Mary Clark,40.0,Female,Diabetes,Albuterol,2018-04-05,120/80,220.0,,098-765-4321
-James Taylor,,Other,,Lisinopril,2019-03-25,110/70,160.0,,123-456-7890
+John Doe,40.0,Female,,Lisinopril,2019-03-25,110/70,180.0,,
+Mary Clark,40.0,Female,Diabetes,Albuterol,2018-04-05,120/80,220.0,,
+James Taylor,,Other,,Lisinopril,2019-03-25,110/70,160.0,,
 Mary Clark,25.0,Male,Hypertension,Lisinopril,2020-02-20,140/90,,,
 James Taylor,35.0,Other,Hypertension,Atorvastatin,2018-04-05,140/90,220.0,,
 James Taylor,60.0,Male,Asthma,Albuterol,2020-01-15,130/85,160.0,,
-Sarah Johnson,35.0,Female,,Lisinopril,2020-02-20,,200.0,,098-765-4321
-Laura Martinez,35.0,Female,Asthma,Lisinopril,2019-12-01,130/85,,,123-456-7890
-John Doe,70.0,Female,Asthma,Albuterol,2020-02-20,110/70,160.0,,098-765-4321
+Sarah Johnson,35.0,Female,,Lisinopril,2020-02-20,,200.0,,
+Laura Martinez,35.0,Female,Asthma,Lisinopril,2019-12-01,130/85,,,
+John Doe,70.0,Female,Asthma,Albuterol,2020-02-20,110/70,160.0,,
 Mary Clark,25.0,Male,Hypertension,None,2018-04-05,120/80,160.0,,
-Emily Davis,70.0,Female,Asthma,Albuterol,2020-02-20,130/85,180.0,,098-765-4321
+Emily Davis,70.0,Female,Asthma,Albuterol,2020-02-20,130/85,180.0,,
 John Doe,25.0,Male,Hypertension,Atorvastatin,2020-01-15,,220.0,,
 Laura Martinez,25.0,Other,Diabetes,None,2020-01-15,130/85,180.0,,
-John Doe,40.0,Male,,Metformin,2019-12-01,140/90,,,098-765-4321
-Robert Brown,,Other,Asthma,Albuterol,2019-03-25,110/70,160.0,,123-456-7890
-Emily Davis,40.0,Male,Hypertension,Atorvastatin,2018-04-05,110/70,180.0,,098-765-4321
-Laura Martinez,,Other,Heart Disease,None,2018-04-05,110/70,220.0,,123-456-7890
+John Doe,40.0,Male,,Metformin,2019-12-01,140/90,,,
+Robert Brown,,Other,Asthma,Albuterol,2019-03-25,110/70,160.0,,
+Emily Davis,40.0,Male,Hypertension,Atorvastatin,2018-04-05,110/70,180.0,,
+Laura Martinez,,Other,Heart Disease,None,2018-04-05,110/70,220.0,,
 Sarah Johnson,70.0,Female,Asthma,Albuterol,2019-03-25,110/70,,,
-Mary Clark,,Other,Diabetes,Lisinopril,2020-01-15,110/70,200.0,,098-765-4321
+Mary Clark,,Other,Diabetes,Lisinopril,2020-01-15,110/70,200.0,,
 David Lee,70.0,Female,Diabetes,Albuterol,2020-01-15,110/70,180.0,,
 Laura Martinez,35.0,Female,Heart Disease,Metformin,2020-02-20,120/80,,,
-Jane Smith,35.0,Other,Hypertension,Albuterol,2019-12-01,,200.0,,123-456-7890
+Jane Smith,35.0,Other,Hypertension,Albuterol,2019-12-01,,200.0,,
 Mary Clark,,Male,Asthma,None,2019-12-01,110/70,180.0,,
-Laura Martinez,,Male,Hypertension,None,2019-12-01,,,,123-456-7890
+Laura Martinez,,Male,Hypertension,None,2019-12-01,,,,
 Robert Brown,70.0,Male,Diabetes,Albuterol,2020-02-20,110/70,,,
 David Lee,40.0,Male,Hypertension,None,2019-12-01,130/85,180.0,,
-Robert Brown,70.0,Male,Diabetes,Lisinopril,2019-03-25,110/70,,,098-765-4321
+Robert Brown,70.0,Male,Diabetes,Lisinopril,2019-03-25,110/70,,,
 David Lee,40.0,Female,Hypertension,Albuterol,2020-02-20,140/90,160.0,,
-Jane Smith,35.0,Male,Heart Disease,Lisinopril,2019-03-25,120/80,180.0,,123-456-7890
-Mary Clark,25.0,Female,,Lisinopril,2020-02-20,130/85,,,123-456-7890
-Sarah Johnson,,Female,Heart Disease,Atorvastatin,2019-12-01,130/85,200.0,,123-456-7890
-Robert Brown,40.0,Female,Heart Disease,Albuterol,2019-03-25,140/90,200.0,,123-456-7890
-Robert Brown,70.0,Other,,None,2019-03-25,110/70,160.0,,098-765-4321
+Jane Smith,35.0,Male,Heart Disease,Lisinopril,2019-03-25,120/80,180.0,,
+Mary Clark,25.0,Female,,Lisinopril,2020-02-20,130/85,,,
+Sarah Johnson,,Female,Heart Disease,Atorvastatin,2019-12-01,130/85,200.0,,
+Robert Brown,40.0,Female,Heart Disease,Albuterol,2019-03-25,140/90,200.0,,
+Robert Brown,70.0,Other,,None,2019-03-25,110/70,160.0,,
 James Taylor,35.0,Other,,Lisinopril,2019-03-25,120/80,180.0,,
 David Lee,40.0,Female,Asthma,Atorvastatin,2020-02-20,130/85,,,
-Michael Wilson,70.0,Other,Asthma,Albuterol,2018-04-05,120/80,,,098-765-4321
-Mary Clark,,Male,Heart Disease,Albuterol,2019-12-01,130/85,200.0,,123-456-7890
-David Lee,,Male,Heart Disease,Metformin,2019-03-25,110/70,160.0,,098-765-4321
+Michael Wilson,70.0,Other,Asthma,Albuterol,2018-04-05,120/80,,,
+Mary Clark,,Male,Heart Disease,Albuterol,2019-12-01,130/85,200.0,,
+David Lee,,Male,Heart Disease,Metformin,2019-03-25,110/70,160.0,,
 James Taylor,60.0,Female,Diabetes,Metformin,2018-04-05,130/85,200.0,,
-John Doe,25.0,Male,Diabetes,Lisinopril,2019-12-01,130/85,200.0,,123-456-7890
+John Doe,25.0,Male,Diabetes,Lisinopril,2019-12-01,130/85,200.0,,
 David Lee,60.0,Female,Asthma,Metformin,2019-12-01,,160.0,,
-Sarah Johnson,35.0,Female,Asthma,Lisinopril,2019-03-25,110/70,180.0,,123-456-7890
+Sarah Johnson,35.0,Female,Asthma,Lisinopril,2019-03-25,110/70,180.0,,
 Mary Clark,40.0,Male,Diabetes,None,2019-03-25,140/90,,,
 James Taylor,35.0,Other,Diabetes,Lisinopril,2020-02-20,140/90,180.0,,
 John Doe,70.0,Male,Hypertension,Metformin,2018-04-05,110/70,220.0,,
 Emily Davis,,Male,Hypertension,None,2018-04-05,140/90,220.0,,
-James Taylor,60.0,Female,Diabetes,Metformin,2019-03-25,110/70,220.0,,098-765-4321
-Emily Davis,60.0,Female,Hypertension,Lisinopril,2019-12-01,140/90,160.0,,098-765-4321
+James Taylor,60.0,Female,Diabetes,Metformin,2019-03-25,110/70,220.0,,
+Emily Davis,60.0,Female,Hypertension,Lisinopril,2019-12-01,140/90,160.0,,
 Mary Clark,60.0,Female,,Atorvastatin,2019-03-25,,200.0,,
-Robert Brown,35.0,Female,Asthma,Albuterol,2019-12-01,140/90,180.0,,123-456-7890
+Robert Brown,35.0,Female,Asthma,Albuterol,2019-12-01,140/90,180.0,,
 James Taylor,,Other,Asthma,Metformin,2019-12-01,130/85,,,
 Jane Smith,40.0,Other,Diabetes,Lisinopril,2019-03-25,110/70,220.0,,
-Emily Davis,70.0,Other,Heart Disease,None,2020-01-15,120/80,180.0,,123-456-7890
-Sarah Johnson,40.0,Female,Diabetes,Metformin,2018-04-05,120/80,220.0,,123-456-7890
+Emily Davis,70.0,Other,Heart Disease,None,2020-01-15,120/80,180.0,,
+Sarah Johnson,40.0,Female,Diabetes,Metformin,2018-04-05,120/80,220.0,,
 Jane Smith,35.0,Female,Hypertension,Metformin,2019-12-01,110/70,220.0,,
 Laura Martinez,70.0,Female,Heart Disease,Albuterol,2019-12-01,,,,
 Laura Martinez,60.0,Other,Hypertension,Lisinopril,2020-01-15,140/90,160.0,,
-John Doe,25.0,Female,,Atorvastatin,2020-02-20,,200.0,,098-765-4321
+John Doe,25.0,Female,,Atorvastatin,2020-02-20,,200.0,,
 Robert Brown,35.0,Male,Hypertension,None,2020-01-15,120/80,160.0,,
 Mary Clark,35.0,Male,,Lisinopril,2020-01-15,110/70,180.0,,
-James Taylor,,Female,,None,2019-12-01,110/70,160.0,,123-456-7890
+James Taylor,,Female,,None,2019-12-01,110/70,160.0,,
 Michael Wilson,40.0,Male,Hypertension,Metformin,2018-04-05,,180.0,,
 Sarah Johnson,35.0,Male,Hypertension,Albuterol,2020-01-15,,180.0,,
 Emily Davis,35.0,Other,,Albuterol,2020-02-20,140/90,200.0,,
-Mary Clark,60.0,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,,,123-456-7890
+Mary Clark,60.0,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,,,
 Jane Smith,60.0,Female,,Albuterol,2020-01-15,130/85,200.0,,
-Laura Martinez,70.0,Other,Asthma,Metformin,2020-01-15,140/90,160.0,,098-765-4321
+Laura Martinez,70.0,Other,Asthma,Metformin,2020-01-15,140/90,160.0,,
 Sarah Johnson,25.0,Male,,Atorvastatin,2020-02-20,130/85,180.0,,
 Michael Wilson,,Male,Heart Disease,Lisinopril,2018-04-05,120/80,220.0,,
 James Taylor,25.0,Female,Asthma,Albuterol,2020-01-15,130/85,220.0,,
-John Doe,70.0,Male,Diabetes,Atorvastatin,2020-01-15,140/90,180.0,,123-456-7890
-Michael Wilson,60.0,Other,Diabetes,Metformin,2018-04-05,130/85,200.0,,098-765-4321
+John Doe,70.0,Male,Diabetes,Atorvastatin,2020-01-15,140/90,180.0,,
+Michael Wilson,60.0,Other,Diabetes,Metformin,2018-04-05,130/85,200.0,,
 Sarah Johnson,40.0,Other,Heart Disease,None,2020-02-20,110/70,,,
 Michael Wilson,60.0,Female,,None,2020-01-15,,200.0,,
 Sarah Johnson,,Other,Hypertension,Metformin,2018-04-05,120/80,180.0,,
@@ -839,163 +839,163 @@ Sarah Johnson,60.0,Other,Heart Disease,Metformin,2020-01-15,110/70,180.0,,
 David Lee,,Female,Asthma,None,2019-03-25,110/70,,,
 Emily Davis,,Other,Asthma,Atorvastatin,2019-12-01,140/90,160.0,,
 Laura Martinez,,Other,Diabetes,None,2019-03-25,,160.0,,
-David Lee,70.0,Other,Asthma,Metformin,2020-01-15,,,,123-456-7890
+David Lee,70.0,Other,Asthma,Metformin,2020-01-15,,,,
 James Taylor,,Male,Heart Disease,Albuterol,2020-02-20,120/80,160.0,,
 David Lee,,Female,Asthma,Lisinopril,2019-12-01,140/90,220.0,,
-Robert Brown,40.0,Female,Heart Disease,Albuterol,2019-03-25,120/80,160.0,,123-456-7890
-Robert Brown,25.0,Female,Hypertension,Albuterol,2018-04-05,130/85,160.0,,123-456-7890
-Laura Martinez,35.0,Male,Diabetes,Metformin,2020-02-20,110/70,160.0,,123-456-7890
+Robert Brown,40.0,Female,Heart Disease,Albuterol,2019-03-25,120/80,160.0,,
+Robert Brown,25.0,Female,Hypertension,Albuterol,2018-04-05,130/85,160.0,,
+Laura Martinez,35.0,Male,Diabetes,Metformin,2020-02-20,110/70,160.0,,
 Michael Wilson,25.0,Male,Asthma,None,2019-03-25,120/80,220.0,,
-Emily Davis,,Female,Heart Disease,Atorvastatin,2018-04-05,110/70,160.0,,123-456-7890
+Emily Davis,,Female,Heart Disease,Atorvastatin,2018-04-05,110/70,160.0,,
 Laura Martinez,40.0,Male,,Albuterol,2020-01-15,140/90,220.0,,
-Sarah Johnson,60.0,Female,Diabetes,None,2018-04-05,130/85,,,123-456-7890
+Sarah Johnson,60.0,Female,Diabetes,None,2018-04-05,130/85,,,
 Jane Smith,40.0,Male,Hypertension,Atorvastatin,2019-03-25,140/90,200.0,,
-Emily Davis,,Other,Heart Disease,Albuterol,2019-03-25,130/85,,,098-765-4321
+Emily Davis,,Other,Heart Disease,Albuterol,2019-03-25,130/85,,,
 Emily Davis,40.0,Other,Hypertension,Atorvastatin,2020-01-15,130/85,200.0,,
 Sarah Johnson,40.0,Female,Hypertension,None,2018-04-05,110/70,,,
-Sarah Johnson,,Male,Asthma,Lisinopril,2018-04-05,140/90,200.0,,123-456-7890
-John Doe,70.0,Male,Asthma,None,2020-01-15,140/90,200.0,,123-456-7890
+Sarah Johnson,,Male,Asthma,Lisinopril,2018-04-05,140/90,200.0,,
+John Doe,70.0,Male,Asthma,None,2020-01-15,140/90,200.0,,
 Laura Martinez,40.0,Other,Heart Disease,Metformin,2018-04-05,120/80,180.0,,
-Sarah Johnson,35.0,Other,,Atorvastatin,2020-01-15,140/90,200.0,,123-456-7890
+Sarah Johnson,35.0,Other,,Atorvastatin,2020-01-15,140/90,200.0,,
 Robert Brown,35.0,Male,Heart Disease,Lisinopril,2020-02-20,120/80,200.0,,
 James Taylor,40.0,Male,,Atorvastatin,2019-03-25,,180.0,,
-Jane Smith,70.0,Male,Hypertension,Atorvastatin,2020-02-20,,160.0,,098-765-4321
-Laura Martinez,60.0,Male,Diabetes,Albuterol,2019-12-01,,160.0,,123-456-7890
-Mary Clark,,Male,Heart Disease,Metformin,2019-12-01,140/90,180.0,,098-765-4321
-Robert Brown,35.0,Male,Heart Disease,Atorvastatin,2019-12-01,140/90,220.0,,123-456-7890
+Jane Smith,70.0,Male,Hypertension,Atorvastatin,2020-02-20,,160.0,,
+Laura Martinez,60.0,Male,Diabetes,Albuterol,2019-12-01,,160.0,,
+Mary Clark,,Male,Heart Disease,Metformin,2019-12-01,140/90,180.0,,
+Robert Brown,35.0,Male,Heart Disease,Atorvastatin,2019-12-01,140/90,220.0,,
 Michael Wilson,60.0,Female,,None,2020-01-15,120/80,200.0,,
 Sarah Johnson,40.0,Male,Hypertension,None,2018-04-05,130/85,200.0,,
 Mary Clark,60.0,Other,Hypertension,Albuterol,2020-02-20,120/80,180.0,,
-Sarah Johnson,25.0,Female,,Metformin,2020-02-20,,180.0,,098-765-4321
-Emily Davis,35.0,Male,Hypertension,Metformin,2020-02-20,120/80,220.0,,123-456-7890
-Robert Brown,40.0,Other,Asthma,None,2020-02-20,130/85,160.0,,098-765-4321
+Sarah Johnson,25.0,Female,,Metformin,2020-02-20,,180.0,,
+Emily Davis,35.0,Male,Hypertension,Metformin,2020-02-20,120/80,220.0,,
+Robert Brown,40.0,Other,Asthma,None,2020-02-20,130/85,160.0,,
 Emily Davis,,Female,Diabetes,Lisinopril,2019-12-01,140/90,,,
 John Doe,70.0,Other,Heart Disease,Albuterol,2020-02-20,120/80,160.0,,
-Emily Davis,40.0,Male,Diabetes,Albuterol,2018-04-05,,200.0,,098-765-4321
-John Doe,,Male,Heart Disease,None,2019-12-01,,180.0,,098-765-4321
+Emily Davis,40.0,Male,Diabetes,Albuterol,2018-04-05,,200.0,,
+John Doe,,Male,Heart Disease,None,2019-12-01,,180.0,,
 John Doe,70.0,Male,Asthma,None,2020-02-20,140/90,220.0,,
-Mary Clark,70.0,Male,Hypertension,Lisinopril,2020-01-15,120/80,160.0,,123-456-7890
-Sarah Johnson,40.0,Female,,Lisinopril,2019-03-25,130/85,220.0,,098-765-4321
+Mary Clark,70.0,Male,Hypertension,Lisinopril,2020-01-15,120/80,160.0,,
+Sarah Johnson,40.0,Female,,Lisinopril,2019-03-25,130/85,220.0,,
 Michael Wilson,60.0,Female,Asthma,Metformin,2019-03-25,140/90,160.0,,
-Emily Davis,60.0,Other,Diabetes,Albuterol,2019-03-25,120/80,200.0,,123-456-7890
-Robert Brown,70.0,Male,,Albuterol,2019-12-01,110/70,,,123-456-7890
+Emily Davis,60.0,Other,Diabetes,Albuterol,2019-03-25,120/80,200.0,,
+Robert Brown,70.0,Male,,Albuterol,2019-12-01,110/70,,,
 John Doe,60.0,Other,Hypertension,None,2020-02-20,,220.0,,
 Sarah Johnson,25.0,Female,Asthma,Metformin,2019-12-01,130/85,220.0,,
-Jane Smith,70.0,Male,,Albuterol,2018-04-05,130/85,,,123-456-7890
+Jane Smith,70.0,Male,,Albuterol,2018-04-05,130/85,,,
 Laura Martinez,70.0,Male,Asthma,Metformin,2020-01-15,130/85,220.0,,
 Mary Clark,,Female,Asthma,Metformin,2020-01-15,,220.0,,
 Michael Wilson,60.0,Female,Hypertension,None,2019-03-25,120/80,160.0,,
 David Lee,70.0,Female,Heart Disease,Metformin,2019-03-25,140/90,160.0,,
-Mary Clark,25.0,Female,,Lisinopril,2019-03-25,120/80,,,123-456-7890
+Mary Clark,25.0,Female,,Lisinopril,2019-03-25,120/80,,,
 Jane Smith,,Female,Hypertension,Lisinopril,2020-02-20,140/90,200.0,,
 Laura Martinez,40.0,Male,Asthma,Atorvastatin,2018-04-05,130/85,220.0,,
-Jane Smith,70.0,Female,Hypertension,None,2018-04-05,120/80,200.0,,123-456-7890
+Jane Smith,70.0,Female,Hypertension,None,2018-04-05,120/80,200.0,,
 Emily Davis,25.0,Male,Heart Disease,Atorvastatin,2018-04-05,130/85,,,
 John Doe,35.0,Male,,Lisinopril,2018-04-05,110/70,,,
 Michael Wilson,25.0,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,160.0,,
-James Taylor,25.0,Female,Diabetes,None,2020-01-15,130/85,220.0,,123-456-7890
+James Taylor,25.0,Female,Diabetes,None,2020-01-15,130/85,220.0,,
 John Doe,,Male,,None,2019-03-25,140/90,180.0,,
 James Taylor,40.0,Female,Heart Disease,Metformin,2018-04-05,110/70,,,
-Laura Martinez,35.0,Female,Asthma,Albuterol,2019-03-25,130/85,220.0,,123-456-7890
-Sarah Johnson,60.0,Female,,Metformin,2018-04-05,130/85,200.0,,123-456-7890
-David Lee,60.0,Other,,None,2019-12-01,110/70,160.0,,098-765-4321
+Laura Martinez,35.0,Female,Asthma,Albuterol,2019-03-25,130/85,220.0,,
+Sarah Johnson,60.0,Female,,Metformin,2018-04-05,130/85,200.0,,
+David Lee,60.0,Other,,None,2019-12-01,110/70,160.0,,
 Robert Brown,25.0,Male,Hypertension,Lisinopril,2020-01-15,110/70,200.0,,
-John Doe,,Other,Asthma,Lisinopril,2019-12-01,120/80,,,123-456-7890
-Michael Wilson,,Female,Diabetes,Metformin,2020-02-20,140/90,,,123-456-7890
-Jane Smith,60.0,Other,Heart Disease,None,2019-03-25,110/70,200.0,,098-765-4321
-Michael Wilson,35.0,Female,Hypertension,Lisinopril,2020-02-20,110/70,,,098-765-4321
+John Doe,,Other,Asthma,Lisinopril,2019-12-01,120/80,,,
+Michael Wilson,,Female,Diabetes,Metformin,2020-02-20,140/90,,,
+Jane Smith,60.0,Other,Heart Disease,None,2019-03-25,110/70,200.0,,
+Michael Wilson,35.0,Female,Hypertension,Lisinopril,2020-02-20,110/70,,,
 Laura Martinez,40.0,Other,Heart Disease,None,2019-03-25,,220.0,,
 James Taylor,35.0,Female,Diabetes,Lisinopril,2019-12-01,110/70,,,
 Jane Smith,70.0,Other,Diabetes,None,2018-04-05,140/90,160.0,,
 Robert Brown,70.0,Other,,Atorvastatin,2018-04-05,130/85,220.0,,
-Robert Brown,40.0,Other,Diabetes,None,2019-03-25,130/85,180.0,,123-456-7890
-John Doe,60.0,Male,Heart Disease,None,2018-04-05,130/85,,,098-765-4321
+Robert Brown,40.0,Other,Diabetes,None,2019-03-25,130/85,180.0,,
+John Doe,60.0,Male,Heart Disease,None,2018-04-05,130/85,,,
 Laura Martinez,40.0,Other,Asthma,Metformin,2019-12-01,130/85,,,
 Sarah Johnson,,Male,Asthma,Atorvastatin,2018-04-05,,160.0,,
 Laura Martinez,70.0,Female,,Albuterol,2019-12-01,110/70,160.0,,
-James Taylor,25.0,Other,Heart Disease,Metformin,2020-02-20,130/85,200.0,,098-765-4321
+James Taylor,25.0,Other,Heart Disease,Metformin,2020-02-20,130/85,200.0,,
 Michael Wilson,25.0,Female,Heart Disease,Albuterol,2019-12-01,120/80,200.0,,
 Robert Brown,60.0,Female,Diabetes,Lisinopril,2020-01-15,130/85,200.0,,
 Michael Wilson,,Other,Heart Disease,Albuterol,2020-01-15,110/70,160.0,,
-Michael Wilson,35.0,Male,Hypertension,None,2020-01-15,130/85,200.0,,098-765-4321
-Michael Wilson,,Other,Diabetes,Albuterol,2019-03-25,,200.0,,123-456-7890
+Michael Wilson,35.0,Male,Hypertension,None,2020-01-15,130/85,200.0,,
+Michael Wilson,,Other,Diabetes,Albuterol,2019-03-25,,200.0,,
 Robert Brown,25.0,Female,Hypertension,Metformin,2019-03-25,140/90,180.0,,
-Mary Clark,25.0,Female,,Metformin,2019-03-25,140/90,200.0,,123-456-7890
-Emily Davis,70.0,Other,Asthma,Albuterol,2019-12-01,110/70,,,098-765-4321
+Mary Clark,25.0,Female,,Metformin,2019-03-25,140/90,200.0,,
+Emily Davis,70.0,Other,Asthma,Albuterol,2019-12-01,110/70,,,
 James Taylor,,Male,,Metformin,2019-03-25,140/90,160.0,,
 Mary Clark,,Male,Asthma,Metformin,2020-02-20,140/90,220.0,,
-James Taylor,25.0,Female,,Albuterol,2020-01-15,120/80,180.0,,123-456-7890
+James Taylor,25.0,Female,,Albuterol,2020-01-15,120/80,180.0,,
 Jane Smith,35.0,Female,Heart Disease,Atorvastatin,2019-12-01,110/70,160.0,,
-Laura Martinez,60.0,Male,Hypertension,Atorvastatin,2020-01-15,110/70,160.0,,123-456-7890
-Laura Martinez,60.0,Other,Asthma,Lisinopril,2019-03-25,140/90,,,123-456-7890
+Laura Martinez,60.0,Male,Hypertension,Atorvastatin,2020-01-15,110/70,160.0,,
+Laura Martinez,60.0,Other,Asthma,Lisinopril,2019-03-25,140/90,,,
 David Lee,,Female,Diabetes,Metformin,2019-12-01,140/90,200.0,,
-Laura Martinez,60.0,Male,Hypertension,Albuterol,2018-04-05,140/90,,,098-765-4321
-Robert Brown,25.0,Female,Diabetes,Metformin,2020-02-20,,200.0,,098-765-4321
+Laura Martinez,60.0,Male,Hypertension,Albuterol,2018-04-05,140/90,,,
+Robert Brown,25.0,Female,Diabetes,Metformin,2020-02-20,,200.0,,
 Sarah Johnson,25.0,Other,Hypertension,None,2019-03-25,130/85,200.0,,
 John Doe,,Male,Hypertension,Metformin,2019-03-25,,160.0,,
 David Lee,,Female,,Metformin,2020-02-20,110/70,200.0,,
 John Doe,70.0,Other,Asthma,Atorvastatin,2020-02-20,120/80,180.0,,
 James Taylor,,Female,Asthma,Albuterol,2018-04-05,130/85,180.0,,
-John Doe,35.0,Other,Hypertension,Metformin,2019-03-25,120/80,180.0,,123-456-7890
-John Doe,60.0,Other,Heart Disease,Atorvastatin,2019-03-25,110/70,160.0,,123-456-7890
+John Doe,35.0,Other,Hypertension,Metformin,2019-03-25,120/80,180.0,,
+John Doe,60.0,Other,Heart Disease,Atorvastatin,2019-03-25,110/70,160.0,,
 David Lee,,Male,Heart Disease,Lisinopril,2020-01-15,110/70,,,
 Jane Smith,40.0,Other,Diabetes,Atorvastatin,2019-12-01,120/80,220.0,,
 Michael Wilson,70.0,Female,Diabetes,Atorvastatin,2019-12-01,120/80,200.0,,
 Laura Martinez,40.0,Other,,Atorvastatin,2020-01-15,120/80,220.0,,
 Laura Martinez,25.0,Other,Hypertension,Metformin,2019-12-01,110/70,,,
-Robert Brown,60.0,Male,Diabetes,Metformin,2020-02-20,140/90,,,123-456-7890
+Robert Brown,60.0,Male,Diabetes,Metformin,2020-02-20,140/90,,,
 David Lee,,Other,Diabetes,Lisinopril,2019-12-01,120/80,160.0,,
 Robert Brown,40.0,Other,Hypertension,None,2019-12-01,130/85,180.0,,
 Sarah Johnson,60.0,Female,,None,2020-01-15,110/70,180.0,,
-Sarah Johnson,25.0,Male,Diabetes,None,2018-04-05,,,,123-456-7890
-Robert Brown,35.0,Male,,Lisinopril,2019-12-01,,160.0,,123-456-7890
-David Lee,70.0,Male,Asthma,None,2019-12-01,130/85,160.0,,123-456-7890
+Sarah Johnson,25.0,Male,Diabetes,None,2018-04-05,,,,
+Robert Brown,35.0,Male,,Lisinopril,2019-12-01,,160.0,,
+David Lee,70.0,Male,Asthma,None,2019-12-01,130/85,160.0,,
 Robert Brown,60.0,Other,,None,2018-04-05,140/90,200.0,,
 Laura Martinez,60.0,Male,Heart Disease,Atorvastatin,2020-01-15,120/80,180.0,,
-Mary Clark,35.0,Other,Heart Disease,Metformin,2018-04-05,110/70,,,098-765-4321
-Emily Davis,60.0,Other,,Metformin,2020-01-15,120/80,220.0,,098-765-4321
+Mary Clark,35.0,Other,Heart Disease,Metformin,2018-04-05,110/70,,,
+Emily Davis,60.0,Other,,Metformin,2020-01-15,120/80,220.0,,
 John Doe,25.0,Female,Heart Disease,Atorvastatin,2020-02-20,110/70,180.0,,
 Emily Davis,25.0,Female,Asthma,Atorvastatin,2020-01-15,,200.0,,
 David Lee,35.0,Female,Hypertension,Atorvastatin,2020-02-20,120/80,160.0,,
 Emily Davis,70.0,Female,Heart Disease,Metformin,2020-02-20,130/85,,,
 Sarah Johnson,,Female,Heart Disease,None,2020-01-15,140/90,180.0,,
-James Taylor,40.0,Other,,Atorvastatin,2019-03-25,130/85,220.0,,098-765-4321
+James Taylor,40.0,Other,,Atorvastatin,2019-03-25,130/85,220.0,,
 John Doe,,Other,Asthma,Lisinopril,2020-01-15,140/90,200.0,,
-Michael Wilson,60.0,Male,Hypertension,Atorvastatin,2019-12-01,120/80,200.0,,098-765-4321
-David Lee,40.0,Other,,Albuterol,2019-12-01,120/80,180.0,,098-765-4321
-John Doe,35.0,Other,,Atorvastatin,2019-03-25,140/90,220.0,,123-456-7890
+Michael Wilson,60.0,Male,Hypertension,Atorvastatin,2019-12-01,120/80,200.0,,
+David Lee,40.0,Other,,Albuterol,2019-12-01,120/80,180.0,,
+John Doe,35.0,Other,,Atorvastatin,2019-03-25,140/90,220.0,,
 Emily Davis,35.0,Female,Asthma,Metformin,2020-02-20,,200.0,,
 Sarah Johnson,70.0,Other,Hypertension,Atorvastatin,2019-03-25,110/70,,,
 Jane Smith,40.0,Female,Asthma,Albuterol,2019-12-01,130/85,200.0,,
-Mary Clark,25.0,Male,Hypertension,Lisinopril,2019-03-25,130/85,220.0,,123-456-7890
+Mary Clark,25.0,Male,Hypertension,Lisinopril,2019-03-25,130/85,220.0,,
 Michael Wilson,40.0,Male,Asthma,None,2020-01-15,130/85,160.0,,
 Mary Clark,60.0,Other,,Atorvastatin,2019-03-25,120/80,160.0,,
 John Doe,25.0,Male,,Albuterol,2020-02-20,130/85,180.0,,
 Sarah Johnson,35.0,Other,Diabetes,Albuterol,2020-01-15,110/70,220.0,,
 Sarah Johnson,40.0,Male,Heart Disease,Lisinopril,2018-04-05,110/70,200.0,,
 Emily Davis,,Female,Asthma,Metformin,2019-12-01,140/90,200.0,,
-Laura Martinez,70.0,Female,Diabetes,Atorvastatin,2019-12-01,120/80,160.0,,098-765-4321
+Laura Martinez,70.0,Female,Diabetes,Atorvastatin,2019-12-01,120/80,160.0,,
 Emily Davis,,Female,Heart Disease,Albuterol,2019-03-25,110/70,160.0,,
 Laura Martinez,70.0,Female,Asthma,Lisinopril,2020-01-15,,,,
-Laura Martinez,60.0,Other,Hypertension,None,2018-04-05,120/80,160.0,,123-456-7890
+Laura Martinez,60.0,Other,Hypertension,None,2018-04-05,120/80,160.0,,
 Michael Wilson,,Male,Heart Disease,Albuterol,2020-01-15,120/80,,,
-Emily Davis,40.0,Other,,Lisinopril,2019-12-01,110/70,200.0,,123-456-7890
+Emily Davis,40.0,Other,,Lisinopril,2019-12-01,110/70,200.0,,
 Jane Smith,40.0,Female,Diabetes,Metformin,2020-01-15,,,,
-Robert Brown,,Other,Heart Disease,Metformin,2018-04-05,140/90,,,098-765-4321
+Robert Brown,,Other,Heart Disease,Metformin,2018-04-05,140/90,,,
 Robert Brown,40.0,Male,Heart Disease,Albuterol,2019-03-25,110/70,180.0,,
-Emily Davis,60.0,Other,,Albuterol,2020-02-20,,160.0,,123-456-7890
+Emily Davis,60.0,Other,,Albuterol,2020-02-20,,160.0,,
 Emily Davis,25.0,Male,Asthma,Atorvastatin,2020-01-15,120/80,,,
 Mary Clark,60.0,Other,Hypertension,Lisinopril,2020-02-20,,200.0,,
 Michael Wilson,70.0,Male,,Albuterol,2019-12-01,120/80,220.0,,
 Emily Davis,60.0,Male,Hypertension,Atorvastatin,2019-03-25,110/70,,,
-Mary Clark,70.0,Female,Asthma,Atorvastatin,2019-03-25,110/70,160.0,,123-456-7890
-Laura Martinez,40.0,Male,Heart Disease,Albuterol,2020-01-15,130/85,180.0,,123-456-7890
+Mary Clark,70.0,Female,Asthma,Atorvastatin,2019-03-25,110/70,160.0,,
+Laura Martinez,40.0,Male,Heart Disease,Albuterol,2020-01-15,130/85,180.0,,
 Sarah Johnson,25.0,Female,Hypertension,Metformin,2019-03-25,130/85,200.0,,
 Sarah Johnson,40.0,Female,Diabetes,Lisinopril,2020-01-15,130/85,180.0,,
 Laura Martinez,35.0,Female,Diabetes,Lisinopril,2020-01-15,110/70,220.0,,
-David Lee,40.0,Other,,Metformin,2020-02-20,140/90,,,098-765-4321
+David Lee,40.0,Other,,Metformin,2020-02-20,140/90,,,
 Mary Clark,70.0,Other,Asthma,Albuterol,2019-03-25,110/70,,,
-Mary Clark,40.0,Other,,Lisinopril,2020-01-15,,160.0,,123-456-7890
+Mary Clark,40.0,Other,,Lisinopril,2020-01-15,,160.0,,
 Laura Martinez,40.0,Other,,Albuterol,2020-02-20,110/70,,,
 Jane Smith,25.0,Male,,Albuterol,2018-04-05,110/70,200.0,,
-James Taylor,40.0,Male,Diabetes,Atorvastatin,2020-02-20,120/80,220.0,,123-456-7890
+James Taylor,40.0,Male,Diabetes,Atorvastatin,2020-02-20,120/80,220.0,,

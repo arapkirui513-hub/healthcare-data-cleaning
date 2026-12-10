@@ -12,12 +12,14 @@ Issues addressed:
   4. "None" strings in Condition column → NaN
   5. ALL CAPS medication names → Title Case
   6. Placeholder/fake emails (name@hospital.org etc.) → NaN
-  7. Placeholder phone numbers (555-555-5555) → NaN
+  7. Placeholder phone numbers (555-555-5555, 123-456-7890, 098-765-4321) → NaN
   8. Blank string cells → NaN
 
 Author : Kevin Kirui
 GitHub : github.com/arapkirui513-hub
 """
+
+import sys
 
 import pandas as pd
 import numpy as np
@@ -37,7 +39,7 @@ PLACEHOLDER_EMAILS = {
     "patient@example.com",
 }
 
-PLACEHOLDER_PHONES = {"555-555-5555"}
+PLACEHOLDER_PHONES = {"555-555-5555", "123-456-7890", "098-765-4321"}
 
 TEXT_AGE_MAP = {
     "forty":  40,
@@ -69,7 +71,7 @@ def snapshot(df: pd.DataFrame) -> dict:
         "rows":               len(df),
         "missing_age":        int(df["Age"].isna().sum()),
         "text_in_age":        int((df["Age"].astype(str).str.lower().isin(TEXT_AGE_MAP)).sum()),
-        "date_formats":       int(df["Visit Date"].nunique()),
+        "non_iso_dates":      int((~df["Visit Date"].dropna().astype(str).str.match(r"^\d{4}-\d{2}-\d{2}$")).sum()),
         "names_with_spaces":  int(df["Patient Name"].str.strip().ne(df["Patient Name"]).sum()),
         "none_condition":     int((df["Condition"] == "None").sum()),
         "missing_condition":  int(df["Condition"].isna().sum()),
@@ -142,7 +144,7 @@ def write_report(before: dict, after: dict, path: str) -> None:
         ("Total rows",             "rows",               False),
         ("Missing Age",            "missing_age",        True),
         ("Text values in Age",     "text_in_age",        True),
-        ("Date formats",           "date_formats",       True),
+        ("Non-ISO visit dates",    "non_iso_dates",      True),
         ("Names with whitespace",  "names_with_spaces",  True),
         ("'None' in Condition",    "none_condition",     True),
         ("Missing Condition",      "missing_condition",  True),
@@ -150,8 +152,8 @@ def write_report(before: dict, after: dict, path: str) -> None:
         ("Missing Cholesterol",    "missing_chol",       True),
         ("Placeholder emails",     "placeholder_emails", True),
         ("Placeholder phones",     "placeholder_phones", True),
-        ("Total missing emails",   "missing_email",      True),
-        ("Total missing phones",   "missing_phone",      True),
+        ("Total missing emails",   "missing_email",      False),
+        ("Total missing phones",   "missing_phone",      False),
     ]
 
     for label, key, lower_is_better in checks:
@@ -176,13 +178,17 @@ def write_report(before: dict, after: dict, path: str) -> None:
         "=" * 60,
     ]
 
-    Path(path).write_text("\n".join(lines))
+    Path(path).write_text("\n".join(lines), encoding="utf-8")
     print(f"Report saved → {path}")
 
 
 # ── MAIN ────────────────────────────────────────────────────────────────────
 
 def main() -> None:
+    # Windows consoles and redirected output default to cp1252, which cannot
+    # encode the arrows and check marks printed below.
+    sys.stdout.reconfigure(encoding="utf-8")
+
     print(f"Loading  → {INPUT_FILE}")
     df_raw = pd.read_csv(INPUT_FILE)
 
